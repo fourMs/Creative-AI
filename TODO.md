@@ -1,5 +1,24 @@
 # TODO
 
+## Added 2026-11-27, AI on non-creative tasks
+
+- [ARJ] `intro.ipynb`, author's note: the new paragraph on administration and leadership lists
+  examples taken from the agent skills (reports, applications, meeting papers, NVA records,
+  feedback on grant applications). Replace them with the examples you want to show, ideally one
+  told in a sentence or two, since the chapter section points students to it.
+- [ARJ] `introduction.ipynb`, "Everyday work" and the lab's at-home step: the routine-task entry is
+  recommended, not assessed. Decide whether it should become a required practice-log entry or a
+  portfolio item; that changes the assessment text in `intro.ipynb` and the Canvas material.
+
+## Added 2026-11-07, from a doctoral thesis on social dynamics of musical interaction
+
+- [ARJ] `co-creation-and-ethics.ipynb`: Emily A. Wood's PhD thesis (McMaster, 2026) is a model of
+  disclosing generative AI: a declaration that lists the tasks (analysis code, figure code, editing,
+  literature search, a schematic, typesetting), names the tool, says the supervisor approved it, and
+  names it again in the methods for one specific script. Quote it only once the thesis is public in
+  McMaster's repository, after the defence on 20 November 2026; her answer to the defence question
+  on AI may be better material.
+
 ## Added 2026-10-27, links saved from email
 
 Six entries in `book/references.bib`; the list is `reference/links.md` in Dropbox. Two are used
