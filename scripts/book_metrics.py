@@ -28,7 +28,7 @@ from pathlib import Path
 
 BOOK = Path(__file__).resolve().parent.parent / "book"
 CHAPTERS = ["intro", "introduction", "how-it-works", "language", "images", "sound", "video",
-            "spatial", "code", "multimodal", "body", "tips-and-tricks"]
+            "spatial", "code", "multimodal", "body", "course", "tips-and-tricks"]
 
 
 PAGES = ["tools.md", "exposition.md"]   # searched for glossary terms, not measured

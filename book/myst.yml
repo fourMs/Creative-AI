@@ -27,6 +27,7 @@ project:
     - file: code.ipynb
     - file: multimodal.ipynb
     - file: body.ipynb
+    - file: course.ipynb
     - file: tips-and-tricks.ipynb
     - file: tools.md
     - file: exposition.md

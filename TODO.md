@@ -1,5 +1,25 @@
 # TODO
 
+## Added 2026-11-29, the cutting round
+
+The ten chapters were cut from 82,201 to 66,415 words (mean 6,642; the Sensing book's chapters
+average 6,619) and the overview from 6,771 to 3,120, with pedagogy, assessment and the reading
+list on a new page, `course.ipynb`. Every passage removed as a paragraph or more is kept, under
+its heading, in `notes/cutting-2026-11-29/<file>-removed.md` (local, not tracked); the state
+before is the tag `pre-cutting-round`. Not read by ARJ.
+
+- [ARJ] Whole sections that went: in `introduction`, "Five layers" (the overview keeps it), "A
+  taxonomy of generative models" and "What is not Creative AI"; in `code`, "Live coding", "A tiny
+  AI-powered web tool", "Agents in time" and "Generating what the code arranges"; in `body`, "A
+  note on quantum computing" and "Robots in performance, care and everyday life". Say which, if
+  any, should come back.
+- [ARJ] `language.ipynb` stopped at 7,044 words against a target of 6,800; the next cuts there
+  would cost substance (the decisions log, "From classifying to generating").
+- [ARJ] 21 citation keys are no longer cited anywhere (the entries stay in `references.bib`), and
+  10 glossary entries went with their sections (kept in `notes/cutting-2026-11-29/glossary-removed.md`).
+- [ARJ] In the overview the signed author's note now sits under "How to read this book", since
+  the section it stood in moved to the new page.
+
 ## Added 2026-11-29, the grid rework
 
 Every week now pairs one data type with one AI strategy, and authorship, ethics and cost run

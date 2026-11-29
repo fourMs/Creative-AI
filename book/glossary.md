@@ -39,14 +39,8 @@ Auditory–visual
 Autoencoder
 : A pair of networks trained together, one compressing an input into a short list of numbers and the other rebuilding the input from it. The short list is a latent representation, and a variational autoencoder shapes that space so that moving through it produces plausible new outputs.
 
-Autoregressive model
-: A model that predicts the next element of a sequence given the previous ones, factorising a distribution over sequences into a chain of small predictions. It powers chat models and a good deal of audio and image generation.
-
 Backpropagation
 : The procedure that computes how each parameter in a neural network should change to reduce the loss, by propagating the error backwards through the network's layers so that gradient descent has something to act on.
-
-Beat tracking
-: Estimating in real time where the pulse of a piece of music falls, so that a listening system can align its own response to it. Musical robots use it to tap along with what they hear.
 
 Belief system
 : A collection of behaviours designed into a robot that lets a human partner perceive it as a partner while playing. The claim is about what a person in the room can reasonably believe, not about the robot's inner life.
@@ -135,9 +129,6 @@ Decolonisation
 Deepfake
 : A generated or altered video, image, or recording that shows an identifiable person saying or doing something they never said or did. The word blends deep learning and fake, and the difference from a legitimate synthetic presenter is consent and labelling.
 
-Demo reel
-: A selected artefact cut from many generation attempts, in which the kept examples are exactly the ones a model happened to get right. It is evidence that a system can sometimes produce a good result, not that it can produce the result you need on demand.
-
 Denoising
 : The step-by-step removal of noise that a diffusion model performs to turn a random starting point into a coherent image, sound, or video, usually carried out in a compressed latent space rather than on raw pixels.
 
@@ -216,9 +207,6 @@ Foundation model
 Four C model
 : Kaufman and Beghetto's scale of creative achievement in four steps: mini-c, the personally meaningful insight of learning; little-c, everyday creativity; Pro-c, the competent new work of trained professionals; and Big-C, the eminent work that changes a field. Most creative AI use sits at little-c and Pro-c.
 
-Four Ps of creativity
-: Mel Rhodes' sorting of creativity research into four strands: the person, the process, the product, and the press, the last being the environment that acts on the other three.
-
 Gaussian splat
 : A scene represented as a very large number of small three-dimensional Gaussians, each with a position, size, orientation, colour, and opacity, optimised until re-rendering it matches a set of input photographs. It renders fast enough to be interactive, but it is a rendering rather than geometry.
 
@@ -230,9 +218,6 @@ Generative adversarial network (GAN)
 
 Gesture
 : The meaning-bearing part of a movement, the component that communicates something to somebody, as distinct from motion, the measurable displacement a sensor records.
-
-Ghost memory
-: Output that feels culturally resonant and quotation-like but cannot be traced to any single source, the moment a generated result feels like a quotation you cannot place.
 
 Guidance scale (CFG)
 : A setting, in image and video models, that strengthens the pull of a prompt against the model's own sense of what is plausible. Too high produces rigid, oversaturated results; too low lets the prompt be politely ignored.
@@ -257,9 +242,6 @@ In-context learning
 
 Inference
 : Using a trained model to produce an output from an input; the parameters do not change.
-
-Innovation
-: In Teresa Amabile's definition, the successful implementation of a creative idea within an organisation. Creativity is the idea and the work; innovation is its uptake, which depends on money, timing, and power as much as on the idea.
 
 Inpainting
 : Regenerating only a masked region of an image while leaving the rest of the pixels alone, using the same denoising process a diffusion model uses to generate from scratch.
@@ -378,9 +360,6 @@ Neural radiance fields (NeRF)
 Noise field
 : A smooth pseudo-random function used to give organic drift to the position, colour, or flow of generated elements, a common building block of procedural generation.
 
-Noisy intermediate-scale quantum (NISQ)
-: John Preskill's name for the current era of quantum hardware, in which devices are small and noisy and run without error correction because it would consume most of the qubits they have.
-
 Offline
 : Not done in real time: a request is made, the system works for seconds or minutes, and a finished result comes back to be judged afterwards. The word is used as in film and audio production and says nothing about the network.
 
@@ -432,14 +411,8 @@ Prompt
 Provenance
 : A record of where a piece of media came from and how it was made. Because a trained model holds no documents to trace an output back to, provenance has to be supplied by the maker rather than retrieved from the system.
 
-Quantum machine learning
-: A research area proposing to run parts of a learning or sampling algorithm on quantum hardware. As of 2026 it has shown no demonstrated advantage for training or running generative models.
-
 Real-time
 : Responding within milliseconds, so that a person can steer a system while it runs, as with an instrument. It is contrasted with offline.
-
-Reasoning model
-: A model trained to spend extra computation on intermediate steps before answering, of the kind wired into the tool-using loops that carry out agentic tasks over many steps.
 
 Recurrent network
 : A network architecture that passes a running summary from one time step to the next, the standard architecture for text and audio until displaced by transformers around 2018.
@@ -485,9 +458,6 @@ Supervision
 
 Sycophancy
 : A model's tendency to agree with or flatter whoever is prompting it rather than to give an accurate or challenging answer, one of the recurring failure modes of language models.
-
-Systems model of creativity
-: Mihaly Csikszentmihalyi's account of creativity as an interaction between a domain of existing works and rules, a field of gatekeepers who decide what enters the domain, and an individual who proposes a change. A work becomes creative when the field accepts it.
 
 Talking head
 : A video of a person, driven from a single photograph or short clip, made to say synthetic speech in that person's likeness. Multilingual versions of the same presenter are a routine feature, and because the technique puts words in an identifiable person's mouth it is a consent and impersonation problem before it is a video problem.
