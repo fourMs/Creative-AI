@@ -1,5 +1,50 @@
 # TODO
 
+## Added 2026-11-29, the grid rework
+
+Every week now pairs one data type with one AI strategy, and authorship, ethics and cost run
+through all ten chapters. The plan is `planning/2026-11-29-grid-rework.md` in the course folder;
+the state before is the tag `pre-grid-rework`. The new text was drafted by agents and has not
+been read by ARJ.
+
+- [ARJ] Read the two new fixed sections in every chapter, "This week's strategy" and "Threads:
+  authorship, ethics and cost", and the new chapter 6 on video. The strategy sections of weeks 1,
+  6, 7, 9 and 10 are mostly new text.
+- [ARJ] Length: `code.ipynb` is 12 400 words of prose and `introduction.ipynb` 10 500. The
+  independent read suggests, as least costly to lose: in code, "Live coding", "A tiny AI-powered
+  web tool" and "Agents in time"; in introduction, "Everyday work", "A taxonomy of generative
+  models" and the innovation paragraph; in body, the quantum note and "Robots in performance,
+  care and everyday life".
+- [ARJ] Research spotlights that now appear twice: the Musical Gestures Toolbox in `video.ipynb`
+  and `code.ipynb`; MishMash in `introduction.ipynb` and `images.ipynb`. One of each pair needs
+  another project.
+- [ARJ] The Ethics thread of `code.ipynb` states as course policy that whoever starts an agent
+  run answers for what it does. Confirm.
+- [ARJ] Claims without a source in the bibliography, to confirm or cite. Doubtful ones first:
+  `introduction.ipynb` "autumn of 2022 … first produced a photograph" and Dartmouth "coined the
+  phrase in 1956" (the proposal is from 1955); `how-it-works.ipynb` "a few hundred million to a
+  few trillion parameters" and AMBIENT as running (it ends in February 2027); `language.ipynb`
+  "over two centuries" for the National Library; `sound.ipynb` the key `DeezerIpsos2024` on a
+  survey "published in November 2025"; `code.ipynb` "the first widely used browser agent";
+  `body.ipynb` "what they call the better Lovelace test". Others: the musical dice game history
+  in `introduction.ipynb` (Kirnberger 1757, the 1792 game under Mozart's name), Markov's 1913
+  analysis in `how-it-works.ipynb`, "175 billion parameters" and "six to eighteen months" in
+  `language.ipynb`, "about 400 million pairs" in `multimodal.ipynb`, the size comparisons in
+  `images.ipynb`, "easily ten times" and tab completion "from 2021" in `code.ipynb`, the GDPR
+  sentence in `body.ipynb`, the Stable Diffusion attribution in the critical look of
+  `images.ipynb`, and the wording of the EU AI Act duty in `video.ipynb#transparency`.
+- [ARJ] Leftover `[2026?]` markers and bracketed queries from before the rework: `language.ipynb`
+  (Wikipedia policy date), `sound.ipynb` (label settlements), `video.ipynb` (three),
+  `spatial.ipynb` (XR pipeline note), `code.ipynb` (tool names, two), `body.ipynb` (two).
+- [ARJ] The energy estimator app has no rows for audio, 3D or an on-device model, so weeks 5, 7
+  and 10 ask for watts times seconds instead. Add rows, with sources, or leave it.
+- [ARJ] No bundled app runs a hidden Markov model or an autoencoder; a figure carries each. A
+  small app for either would complete the set.
+- [ARJ] The overview: the learning outcomes box has eleven outcomes against four in the course
+  description; "10 ECTS (suggested)"; the draft catalogue description; whether animation, named
+  in the course description, gets a section in `video.ipynb`.
+- [ARJ] The bibliography entry `ISMM_CoMo` points to an address that returns 404.
+
 ## Added 2026-11-27, AI on non-creative tasks
 
 - [ARJ] `intro.ipynb`, author's note: the new paragraph on administration and leadership lists
@@ -12,7 +57,7 @@
 
 ## Added 2026-11-07, from a doctoral thesis on social dynamics of musical interaction
 
-- [ARJ] `co-creation-and-ethics.ipynb`: Emily A. Wood's PhD thesis (McMaster, 2026) is a model of
+- [ARJ] `introduction.ipynb`, "Being honest about your own use": Emily A. Wood's PhD thesis (McMaster, 2026) is a model of
   disclosing generative AI: a declaration that lists the tasks (analysis code, figure code, editing,
   literature search, a schematic, typesetting), names the tool, says the supervisor approved it, and
   names it again in the methods for one specific script. Quote it only once the thesis is public in
@@ -28,7 +73,7 @@ Six entries in `book/references.bib`; the list is `reference/links.md` in Dropbo
 - [ARJ] CoMo from ISMM, IRCAM (`ISMM_CoMo`): motion interaction with sound, for `body.ipynb`.
 - [ARJ] Open Stage Control (`OpenStageControl`): control surfaces, for `tools.md` or the apps.
 - [ARJ] Jonathan Woahn on whether KI will pay for content (`Woahn2026Content`): for
-  `co-creation-and-ethics.ipynb`.
+  the Labour section of `code.ipynb` or the copyright section of `images.ipynb`.
 - [ARJ] Jill Walker Rettberg on Wikidata as a research tool (`Rettberg2024Wikidata`): the book
   already uses Wikidata; cite her post where it is introduced.
 - [ARJ] History leads (`notes/genai-timeline-leads.tsv`, local only since `notes/` is not tracked; the spreadsheet is in the course folder in Dropbox): 91 dated works from 1940 to 2023 across

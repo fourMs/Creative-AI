@@ -50,7 +50,16 @@ def convert(md):
             i += 1
             continue
         if line.startswith("## ") and buf:
+            # A label line such as (strategy)= belongs with the heading it names.
+            carry = []
+            k = len(buf) - 1
+            while k >= 0 and not buf[k].strip():
+                k -= 1
+            if k >= 0 and buf[k].startswith("(") and buf[k].rstrip().endswith(")="):
+                carry = [buf[k]]
+                del buf[k:]
             flush()
+            buf.extend(carry)
         buf.append(line); i += 1
     flush()
     return {"cells": cells,

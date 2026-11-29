@@ -19,10 +19,10 @@ project:
     - file: intro.ipynb
     - file: introduction.ipynb
     - file: how-it-works.ipynb
-    - file: co-creation-and-ethics.ipynb
     - file: language.ipynb
     - file: images.ipynb
     - file: sound.ipynb
+    - file: video.ipynb
     - file: spatial.ipynb
     - file: code.ipynb
     - file: multimodal.ipynb

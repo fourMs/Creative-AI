@@ -7,6 +7,8 @@ Exit 0 when clean; otherwise print `file: problem` lines and exit 1.
 import argparse, json, os, re, sys
 
 ORDERED = [
+    "## This week's strategy:",
+    "## Threads: authorship, ethics and cost",
     "## This week's lab: Explore, Reflect, Create",
     "### Explore", "### Reflect", "### Create",
     "## A critical look:",
@@ -65,7 +67,7 @@ def check(book):
                 problems.append(f"{rel}: missing or out of order marker {marker!r} (template order)")
             else:
                 pos = at
-        lab = text.find(ORDERED[0]); spot = text.find(SPOTLIGHT)
+        lab = text.find(ORDERED[2]); spot = text.find(SPOTLIGHT)
         if spot == -1 or (lab != -1 and spot > lab):
             problems.append(f"{rel}: Research spotlight missing or after the lab")
     return problems

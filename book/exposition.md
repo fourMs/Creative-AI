@@ -10,7 +10,7 @@ An exposition suits this course because it keeps the work and the reflection sid
 
 ## Compulsory assignments
 
-Four assignments are compulsory, each assessed pass or fail. A1, an AI-augmented self-introduction, is due in week 2, and A2, a text in your own discipline, in week 5. The ethics essay is set in week 3 and due in week 7, and A3, a multimodal mini-piece, is due in week 8. A failed assignment can be revised once. All four must be approved before you can sit the exam.
+Four assignments are compulsory, each assessed pass or fail. A1, an AI-augmented self-introduction, starts in week 1 and is due in week 2. A2, a text in your own discipline, starts in week 3 and is due in week 5. The ethics essay is set in week 3 and due in week 7, and A3, a multimodal mini-piece, starts in week 6 and is due in week 8. A failed assignment can be revised once. All four must be approved before you can sit the exam.
 
 The assignments are not finished when they are approved. Each one comes back as part of the portfolio, revised in the light of the feedback you received, so keep the feedback with the assignment.
 
@@ -50,7 +50,7 @@ You can make the final piece alone or in a group of up to three. Grades are indi
 
 ## Technical requirements
 
-- The final piece must use at least two different data types, for example text and image, image and video, audio and code, or 3D and text. It must also use at least two AI strategies, meaning two different tools or models, for example a language model for the text and a diffusion model for the images. Together these are the technical bar of the course.
+- The final piece must use at least two different data types, for example text and image, image and video, audio and code, or 3D and text. It must also use at least two AI strategies, meaning two different tools or models, for example a transformer for the text and diffusion for the images. [The grid](intro.ipynb#the-grid) in the overview is the menu of data types and strategies. Together these are the technical bar of the course.
 - All prompts, generations, and decisions must be logged and handed in with the portfolio.
 - The portfolio and the reflection must explicitly acknowledge which AI tools were used, with versions or dates.
 
@@ -73,7 +73,7 @@ The PDF is the version that is assessed, because an exposition can still be edit
 
 [Recommendation: assess the PDF copy handed in at the deadline and use the URL for media. Confirm with the study administration how an exam with an external link is delivered in Inspera or Canvas.]
 
-The proposal for the final piece in week 9 and the peer review in week 10 are the two checkpoints on the way there. Neither is graded, and both exist to give you feedback while there is still time to use it.
+The proposal for the final piece, which starts in week 8 and is due in week 9, and the peer review in week 10 are the two checkpoints on the way there. Neither is graded, and both exist to give you feedback while there is still time to use it.
 
 ## What "good" looks like
 

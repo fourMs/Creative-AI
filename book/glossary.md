@@ -6,6 +6,9 @@ This page collects the technical vocabulary of the book in one place, as a looku
 4E cognition
 : The view that cognition is embodied, embedded, enactive, and extended. That is, it is shaped by the body, fitted to a physical and social setting, brought forth through activity, and reaching into external resources that are reliably available and trusted the way memory is trusted.
 
+Adversarial training
+: Training two networks against each other: a generator that makes samples and a judge, the discriminator, that tries to tell them from real data, so that each improves because the other does. Since a generator can be trained against any judge, a detector included, it is also the reason that detecting fakes is an arms race.
+
 Aesthetic control
 : The precision with which a person can steer a generative system towards the artefact they actually want. Sampler settings, conditioning, and reference material are the layers of a pipeline that give a maker this control.
 
@@ -18,8 +21,11 @@ AI literacy
 Alignment training (RLHF)
 : Shaping a raw next-token predictor into a system that answers questions, follows instructions, and refuses some requests, using human or model-generated feedback rather than plain next-token prediction.
 
+Alt text
+: The short description of an image that a screen reader reads aloud to someone who cannot see it. A multimodal model can draft one in a second, but whoever publishes it answers for what it says.
+
 Anarchive
-: A computational memory that holds no fixed documents but continuously reorganises cultural traces into new generative forms, a term used by Pierre Cassou-Noguès and Gwenola Wagon. Chapter 3 uses it for the latent space of a trained model, where provenance is unstable and meaning is relational rather than documentary.
+: A computational memory that holds no fixed documents but continuously reorganises cultural traces into new generative forms, a term used by Pierre Cassou-Noguès and Gwenola Wagon. Chapter 5 uses it for the latent space of a trained model, where provenance is unstable and meaning is relational rather than documentary.
 
 Attention
 : The mechanism in a transformer that lets every element of a sequence look at every other element. It is what allows a model to relate a word at the end of a paragraph to one at the beginning.
@@ -90,6 +96,9 @@ Conditioning
 Context window
 : The maximum number of tokens a model can attend to at once, holding the system instructions, the conversation so far, and its own previous replies. Anything outside it was never seen by the model.
 
+Contrastive learning
+: Training on pairs that belong together, such as pictures with their captions, by pulling each matching pair closer and pushing the mismatched pairs apart. Nobody labels the data, since the pairing that already exists is the only teaching signal.
+
 Control signal
 : An input such as a pose skeleton, an edge map, or a depth map that conditions the shape and composition of a generated image, sound, or video rather than its content.
 
@@ -101,6 +110,9 @@ Convergent thinking
 
 Convolutional network
 : A network architecture that slides small parameter patches across an image, the dominant approach to computer vision for most of the 2010s.
+
+Corpus
+: A collection of text, or of other material such as recordings, gathered for a model to learn from. The plural is corpora.
 
 Coupling
 : The lawful, physically fixed link between an action and the sound it produces in an acoustic instrument. An electronic or digital instrument has a mapping instead.
@@ -114,8 +126,14 @@ Data type
 Data workers
 : People, often in low-wage countries, who label images, rank model outputs, and write fine-tuning examples. They are the reason a model behaves the way it does, and some carry the psychological cost of moderating violent or abusive material.
 
+Decoder
+: The half of an autoencoder that rebuilds an input from its code. More widely, the part of a model that turns an internal representation back into text, sound, or pixels.
+
 Decolonisation
 : In the context of AI, the argument that Western and English-language dominance in training data is not a skewed sample to be corrected but a settled assumption about whose knowledge counts as common. It asks who defines the default rather than how to rebalance a dataset.
+
+Deepfake
+: A generated or altered video, image, or recording that shows an identifiable person saying or doing something they never said or did. The word blends deep learning and fake, and the difference from a legitimate synthetic presenter is consent and labelling.
 
 Demo reel
 : A selected artefact cut from many generation attempts, in which the kept examples are exactly the ones a model happened to get right. It is evidence that a system can sometimes produce a good result, not that it can produce the result you need on demand.
@@ -125,6 +143,9 @@ Denoising
 
 Diffusion model
 : A generative model trained to remove noise step by step, so that it can turn pure noise into a coherent image, sound, or video.
+
+Discriminator
+: The research literature's name for the judge in a generative adversarial network: the network that is shown a mix of real and generated samples and answers, for each, real or fake.
 
 Distillation
 : Training a smaller student model to imitate a larger teacher model, which is how capable models end up small and fast enough to run on a phone.
@@ -140,6 +161,9 @@ Embedding
 
 Embodiment
 : Having a body in a scene, with a height, a reach, and hands that may or may not be one's own. It turns scale from an aesthetic setting into a bodily fact once a person is standing next to a virtual object.
+
+Encoder
+: The half of an autoencoder that compresses an input into a short list of numbers, the code. More widely, the part of a model that turns a piece of data into a vector, as the image and text encoders behind a shared embedding do.
 
 End-frame conditioning
 : Giving a video model the last frame of a shot as well as the first, so that it has a destination to interpolate towards instead of inventing where the shot goes.
@@ -173,6 +197,9 @@ Fine-tuning
 
 Fitness function
 : The score an evolutionary algorithm optimises, saying how good a candidate is. When a person supplies the score by choosing favourites instead, the search becomes interactive evolution.
+
+Fitting
+: Adjusting the numbers in a description of one scene until a rendering of the description reproduces the photographs of that scene. It is optimisation without a dataset: nothing is learned from other scenes, so the model is the scene.
 
 Five layers
 : The book's framework for separating what kind of question a claim about a generative system is asking: data, model, interface, practice, and culture.
@@ -256,7 +283,7 @@ Large language model (LLM)
 : A transformer trained to predict the next token in text, on which chat, coding, and reasoning behaviours are built.
 
 Latency
-: The delay between an action and a system's response. Below about ten milliseconds a response feels caused by the action; beyond it, it feels like a reply, which sets the design budget for anything meant to be played in real time.
+: The delay between an action and a system's response. Below the low tens of milliseconds a response feels caused by the action; beyond it, it feels like a reply, which sets the design budget for anything meant to be played in real time.
 
 Latent action
 : In a world model, the compressed representation of what a user or agent does between two frames, learnt from video without labels, so that the model can predict the next frame given an action.
@@ -289,7 +316,7 @@ Mapping
 : The invented link between an action and a sound, or between a sensor and a generator, in an electronic or digital system. A mapping needs enough continuity for a small change in action to produce a small change in result, or it cannot be learnt.
 
 Markov chain
-: A rule-based generative method that draws the next event, such as the next note in a melody, from a table of transition probabilities conditioned on the current state.
+: A model in which the next step depends only on the current state. Used to generate, it counts in a corpus which word or note follows which, and then draws the next one from that table of counts, so it is learned from examples and not written as rules.
 
 Memorisation
 : A trained model reproducing something close to a specific training example rather than a general statistical pattern. It is real but rare, and concentrated on examples the training data contained many times over.
@@ -324,6 +351,9 @@ Multisensory
 Music question–answering (MQA)
 : A machine-learning task in which a system answers questions about a piece of music. Systems that work from audio alone miss what a performance shows, which is why datasets pair audio–video recordings with questions written against both.
 
+Musical dice game
+: A parlour entertainment of the late eighteenth century in which a throw of two dice picks each bar of a piece from a table of bars written in advance. It is the book's first example of rules and chance: the composer writes what is allowed, and the dice choose.
+
 Musicking
 : Christopher Small's term for music as something people do together rather than as a work to be contemplated. A musicking robot is judged on the same terms, not on an inner musical understanding but on whether a human partner can perceive it, and play with it, as a partner.
 
@@ -335,6 +365,9 @@ Negative prompt
 
 Neural audio codec
 : A model that compresses sound into a short sequence of discrete codes, from which a classifier can be trained or a generator can predict new codes to hand to the codec's decoder.
+
+Neural field
+: A small neural network that takes a point in space and returns what is there, such as a colour and a density, so that the network itself is the description of one scene. A neural radiance field is the best-known kind.
 
 Neural network
 : A stack of layers, each of which multiplies its input by a set of parameters, adds a small offset, and passes the result through a simple non-linear function. Stacking this operation many times produces something flexible enough to model very complex patterns.
@@ -374,6 +407,9 @@ P-creativity
 
 Parameters
 : The numbers, often billions of them, inside a model that determine which input produces which output. Training adjusts them to reduce a loss, and inference uses them unchanged.
+
+Personal data
+: Data that can be linked to an identifiable person. Motion and body data are personal data, since the way a person walks, gestures, or holds an instrument can point back to that person even when no face or name is stored.
 
 Photogrammetry
 : Reconstructing a three-dimensional mesh by matching features across many overlapping photographs and triangulating camera positions from the result. It is a decades-old technique into which machine learning has mostly entered as denoising and feature matching.
@@ -425,6 +461,9 @@ Seed
 
 Server-based model
 : A model that runs in a data centre and is reached over the network. It is usually larger and more capable than a local model, and it is paid for in money, in energy, and in whatever the provider's data policy permits.
+
+Shared embedding
+: An embedding space that holds two or more data types at once, so that a picture and a sentence about the same thing can be neighbours. It is learned by contrastive learning, and it is what lets images be searched by words and a generator be steered by a prompt.
 
 Shot
 : The honest unit of video generation in the mid-2020s, since almost every system produces a single continuous take rather than a scene or a film. Cuts between shots are assembled afterwards in an editor.

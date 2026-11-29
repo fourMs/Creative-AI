@@ -27,7 +27,7 @@ import sys
 from pathlib import Path
 
 BOOK = Path(__file__).resolve().parent.parent / "book"
-CHAPTERS = ["intro", "introduction", "how-it-works", "co-creation-and-ethics", "language", "images", "sound",
+CHAPTERS = ["intro", "introduction", "how-it-works", "language", "images", "sound", "video",
             "spatial", "code", "multimodal", "body", "tips-and-tricks"]
 
 

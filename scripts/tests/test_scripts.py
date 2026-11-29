@@ -46,6 +46,16 @@ Opens by naming the culture layer.
 MishMash.
 :::
 
+(strategy)=
+## This week's strategy: rules
+
+Rules.
+
+(threads)=
+## Threads: authorship, ethics and cost
+
+**Authorship.** Who.
+
 ## This week's lab: Explore, Reflect, Create
 
 ### Explore
