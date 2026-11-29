@@ -20,6 +20,8 @@ ORDERED = [
 SPOTLIGHT = ":::{admonition} Research spotlight"
 CITE_RE = re.compile(r"\[@([^\]]+)\]")
 FIG_RE = re.compile(r"(?:\{figure\}|\{image\}|\]\()\s*(figures/[^\s\)]+)")
+LABEL_RE = re.compile(r"^\(([a-z0-9-]+)\)=\s*$", re.M)
+LINK_RE = re.compile(r"\]\(([\w.-]+\.(?:ipynb|md))#([a-z0-9-]+)\)")
 TITLE_RE = re.compile(r'^title:\s*"?(\d+)\.\s', re.M)
 
 def text_of(path):
@@ -46,6 +48,7 @@ def bib_keys(book):
 
 def check(book):
     problems, keys = [], bib_keys(book)
+    labels, links = {}, []
     for rel in toc_files(book):
         path = os.path.join(book, rel)
         if not os.path.exists(path):
@@ -58,6 +61,11 @@ def check(book):
         for m in FIG_RE.finditer(text):
             if not os.path.exists(os.path.join(book, m.group(1))):
                 problems.append(f"{rel}: missing figure {m.group(1)}")
+        for label in LABEL_RE.findall(text):
+            if label in labels:
+                problems.append(f"{rel}: label ({label})= is also in {labels[label]}; labels are book-wide")
+            labels[label] = rel
+        links.extend((rel, f, anchor) for f, anchor in LINK_RE.findall(text))
         if not TITLE_RE.search(text):
             continue
         pos = -1
@@ -70,6 +78,9 @@ def check(book):
         lab = text.find(ORDERED[2]); spot = text.find(SPOTLIGHT)
         if spot == -1 or (lab != -1 and spot > lab):
             problems.append(f"{rel}: Research spotlight missing or after the lab")
+    for rel, f, anchor in links:
+        if labels.get(anchor) != f:
+            problems.append(f"{rel}: link to {f}#{anchor} does not match a label in that file")
     return problems
 
 if __name__ == "__main__":
