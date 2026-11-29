@@ -43,6 +43,14 @@ been read by ARJ.
 - [ARJ] The overview: the learning outcomes box has eleven outcomes against four in the course
   description; "10 ECTS (suggested)"; the draft catalogue description; whether animation, named
   in the course description, gets a section in `video.ipynb`.
+- [ARJ] Contradictions found while the quizzes were written, all in text from before the rework:
+  `code.ipynb` says the four assistant patterns are "stable since about 2023" and that the agentic
+  one "became usable during 2025", and that an agent always has a stopping criterion while
+  Dr. Squiggles has none; `spatial.ipynb` says in its summary that splatting "has been the default
+  since 2023" where the body says it was published that year; `body.ipynb` hedges the quantum
+  claim with a marker in the note and states it flatly in the summary, and calls ZRob's learning
+  "a third way" beside "written, learned or evolved"; `multimodal.ipynb` says the failures "follow
+  from the architecture rather than from insufficient training" against an earlier passage.
 - [ARJ] The bibliography entry `ISMM_CoMo` points to an address that returns 404.
 
 ## Added 2026-11-27, AI on non-creative tasks
