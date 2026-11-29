@@ -31,3 +31,8 @@ Six entries in `book/references.bib`; the list is `reference/links.md` in Dropbo
   `co-creation-and-ethics.ipynb`.
 - [ARJ] Jill Walker Rettberg on Wikidata as a research tool (`Rettberg2024Wikidata`): the book
   already uses Wikidata; cite her post where it is introduced.
+- [ARJ] History leads (`notes/genai-timeline-leads.tsv`, local only since `notes/` is not tracked; the spreadsheet is in the course folder in Dropbox): 91 dated works from 1940 to 2023 across
+  poetry, visual art, games, film, dance and music; the book names 9 of them. The table was
+  generated from web pages and has wrong years (Sketchpad, the Transformer, The Dark Knight), so
+  every line needs a proper source before use. Strongest gaps: dance (Beaman 1964, Noll 1967,
+  LifeForms 1986) and story generation (BRUTUS, MEXICA, RACTER).
