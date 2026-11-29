@@ -7,7 +7,7 @@
 A1, A2, the ethics essay, and A3, each revised after feedback. Under each, two or three sentences on what the feedback said, what you changed, and why.
 
 ## The final piece
-Embed the media so that a reader meets the work first. A live piece becomes a recording, an interactive piece is embedded or linked, and a printed or 3D object is documented with photographs or a short video. Name the data types, at least two, for example text and image.
+Embed the media so that a reader meets the work first. A live piece becomes a recording, an interactive piece is embedded or linked, and a printed or 3D object is documented with photographs or a short video. Name the data types, at least two, for example text and image, and the AI strategies, at least two different tools or models.
 
 ## The brief
 Who the final piece is for and what it had to do.

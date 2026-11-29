@@ -50,7 +50,7 @@ You can make the final piece alone or in a group of up to three. Grades are indi
 
 ## Technical requirements
 
-- The final piece must use at least two different data types, for example text and image, image and video, audio and code, or 3D and text. This is the technical bar of the course.
+- The final piece must use at least two different data types, for example text and image, image and video, audio and code, or 3D and text. It must also use at least two AI strategies, meaning two different tools or models, for example a language model for the text and a diffusion model for the images. Together these are the technical bar of the course.
 - All prompts, generations, and decisions must be logged and handed in with the portfolio.
 - The portfolio and the reflection must explicitly acknowledge which AI tools were used, with versions or dates.
 
