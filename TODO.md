@@ -109,3 +109,4 @@ Six entries in `book/references.bib`; the list is `reference/links.md` in Dropbo
   generated from web pages and has wrong years (Sketchpad, the Transformer, The Dark Knight), so
   every line needs a proper source before use. Strongest gaps: dance (Beaman 1964, Noll 1967,
   LifeForms 1986) and story generation (BRUTUS, MEXICA, RACTER).
+- [ME] A short contribution guide for students (CONTRIBUTING.md): how to suggest a change on github.com, with and without an agent; the front page of MUS2655 promises that the class co-writes the book (Alexander, 30 November 2026). See the course folder, planning/2026-12-01-tools-and-front-page.md.
