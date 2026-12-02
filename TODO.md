@@ -2,6 +2,11 @@
 
 ## Added 2026-12-02, classification
 
+- [ARJ] The course is taught as if it were an arts school (Alexander, 2 December 2026). The
+  course page (`course.ipynb`, "Studio labs and process over polish") says studio-style but not
+  that. [Say it there in one sentence, and call the last round of each lab a crit, recommended;
+  the lab starters in the course repository already use brief, sketch and crit.]
+
 - [ARJ] Read the new paragraph on classifiers (nearest neighbours, decision trees, support vector
   machines, neural networks) after the figure in "From classifying to generating" in
   `language.ipynb`, the classifier row in the kinds-of-AI table in `introduction.ipynb`, and the
