@@ -1,13 +1,22 @@
 # TODO
 
+## Added 2026-12-02, several authors
+
+- [ARJ] The book no longer says "I": the author's note speaks of "our" use, names Alexander in the
+  third person, and says Vincenzo Madaghiele and Jinyue Guo contribute from 2027; the signature is
+  gone and the style check now fails on "I" anywhere outside quotation. [Add them to the authors in
+  `myst.yml` and the overview's front matter now, or when they have contributed? Recommended: when
+  their first chapter or section is merged, with "(ed.)" kept for Alexander.]
+
 ## Added 2026-12-02, Getting ready
 
 - [ARJ] Seven public pages under "Getting ready" (accounts, laptop, terminal and Markdown, Git,
   Python, consent), moved here from the course repository so that students can read them before
   they are added. Two decisions taken as recommended, to confirm before pushing: media over 20 MB
   go in the student's Research Catalogue exposition (`getting-ready.md`); the github.uio.no
-  sign-in route in `setup-git.md` (Git Credential Manager, else a personal access token) is still
-  to be tried from Windows, macOS and Linux before January.
+  sign-in in `setup-git.md` (Feide through the Git Credential Manager, else a personal access token,
+  since the UiO password does not work for Git with Feide) is still to be tried from Windows, macOS
+  and Linux before January.
 
 ## Added 2026-12-02, classification
 

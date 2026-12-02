@@ -49,18 +49,20 @@ commits are recognised as yours. In a terminal, on any system:
 
 ## 3. Sign in to github.uio.no and copy the repository
 
-Log in once at <https://github.uio.no> with your UiO username, and make sure the teacher has added
+Log in once at <https://github.uio.no> through Feide, with your UiO username and password, and make
+sure the teacher has added
 you to the course repository. Then, in Visual Studio Code:
 
 1. Open the command palette (Ctrl+Shift+P, or Cmd+Shift+P on a Mac) and choose "Git: Clone".
 2. Paste `https://github.uio.no/IMV/creative-ai-2027v.git` and choose a folder on your laptop,
    for instance Documents. Keep it out of folders that a sync service copies (OneDrive, Dropbox,
    iCloud): sync and Git fight over the same files.
-3. When Git asks you to sign in, a browser window opens through the Git Credential Manager, or Git
-   asks for a password. If a password is asked for, use a personal access token instead of your
-   UiO password: on github.uio.no, your picture, Settings, Developer settings, Personal access
-   tokens, a classic token with the "repo" box ticked. A token is a password: it goes into the
-   sign-in box and never into a file.
+3. When Git asks you to sign in, a browser window usually opens through the Git Credential Manager,
+   and you log in through Feide as on the web. If Git asks for a password in the terminal instead,
+   your UiO password will not work, since github.uio.no signs you in through Feide: make a personal
+   access token on github.uio.no (your picture, Settings, Developer settings, Personal access
+   tokens, a classic token with the "repo" box ticked) and give it as the password. A token is a
+   password: it goes into the sign-in box and never into a file.
 4. Open the cloned folder when Visual Studio Code offers to.
 
 The same in a terminal:

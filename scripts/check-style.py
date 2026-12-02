@@ -34,9 +34,8 @@ line by line for:
     "audiovisual"       "audiovisual" outside "Audiovisual Rhythms"
                         and cite keys, or the hyphenated forms
                         "audio-visual" / "auditory-visual"
-    first-person        first-person singular "I" in prose, except in
-                        the one signed author's note, the section
-                        that follows the label (author-note)=
+    first-person        first-person singular "I" in prose; the book
+                        has several authors and no section is exempt
     lecturer-we         the lecturer's "we" ("we will", "let us", and
                         the like); report-only, never fails --strict,
                         because "we" about UiO or the fourMs Lab is
@@ -360,7 +359,7 @@ def check_text(text, allowlist):
                 hits.append((lineno, "audiovisual", excerpt(line, m.start(), m.end())))
 
         # first-person singular (quoted or *italicised* examples excluded)
-        for m in ([] if in_author_note else FIRST_PERSON_RE.finditer(examples_masked)):
+        for m in FIRST_PERSON_RE.finditer(examples_masked):
             hits.append((lineno, "first-person", excerpt(line, m.start(), m.end())))
 
         # the lecturer's "we" (report-only)

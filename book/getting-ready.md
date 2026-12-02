@@ -15,7 +15,7 @@ nobody is behind for asking.
 
 ## First evening: accounts (about 30 minutes)
 
-- [ ] github.uio.no: log in at <https://github.uio.no> with your UiO username, and send the
+- [ ] github.uio.no: log in at <https://github.uio.no> through Feide, with your UiO username, and send the
   username to the teacher so that you can be added to the course repository.
 - [ ] github.com and GitHub Education: create an account at <https://github.com> and apply for the
   student benefits at <https://github.com/education> with your UiO address. Approval can take
