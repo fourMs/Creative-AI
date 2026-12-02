@@ -28,6 +28,15 @@ project:
     - file: multimodal.ipynb
     - file: body.ipynb
     - file: course.ipynb
+    - title: Getting ready
+      children:
+        - file: getting-ready.md
+        - file: laptop-and-software.md
+        - file: terminal-and-markdown.md
+        - file: setup-git.md
+        - file: working-with-git.md
+        - file: setup-python.md
+        - file: consent.md
     - file: tips-and-tricks.ipynb
     - file: tools.md
     - file: exposition.md

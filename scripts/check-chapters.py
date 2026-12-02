@@ -37,9 +37,11 @@ def toc_files(book):
         if s.startswith("toc:"):
             in_toc = True; continue
         if in_toc:
+            # nested entries (a "- title:" with "children:") are indented; the toc ends at the
+            # next line that is not indented, such as "site:"
             if s.startswith("- file:"):
                 files.append(s.split(":", 1)[1].strip())
-            elif s and not s.startswith("-") and not s.startswith("#"):
+            elif s and not line[:1].isspace() and not s.startswith("#"):
                 in_toc = False
     return files
 
