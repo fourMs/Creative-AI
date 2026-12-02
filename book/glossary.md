@@ -120,6 +120,9 @@ Data type
 Data workers
 : People, often in low-wage countries, who label images, rank model outputs, and write fine-tuning examples. They are the reason a model behaves the way it does, and some carry the psychological cost of moderating violent or abusive material.
 
+Decision tree
+: A classifier that asks a chain of yes-or-no questions about the features of an input, such as whether a sound is loud and then whether it is bright, and gives the label at the end of the chain. A person can read the chain.
+
 Decoder
 : The half of an autoencoder that rebuilds an input from its code. More widely, the part of a model that turns an internal representation back into text, sound, or pixels.
 
@@ -455,6 +458,9 @@ Subsumption architecture
 
 Supervision
 : The reading skill of deciding whether to accept a model's output, spotting what it failed to handle, and judging which of two versions is better. It is the bottleneck in working with generative tools, since a model cannot judge its own work.
+
+Support vector machine
+: A classifier that draws the boundary between two categories with the widest margin to the nearest examples on either side. With a kernel it can bend the boundary around data that no straight line separates.
 
 Sycophancy
 : A model's tendency to agree with or flatter whoever is prompting it rather than to give an accurate or challenging answer, one of the recurring failure modes of language models.

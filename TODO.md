@@ -1,5 +1,16 @@
 # TODO
 
+## Added 2026-12-02, classification
+
+- [ARJ] Read the new paragraph on classifiers (nearest neighbours, decision trees, support vector
+  machines, neural networks) after the figure in "From classifying to generating" in
+  `language.ipynb`, the classifier row in the kinds-of-AI table in `introduction.ipynb`, and the
+  sentence on classifiers in interactive machine learning in `body.ipynb`. It adds about 150 words
+  to `language`, which was already over its target. [Keep it in chapter 3, recommended, since the
+  boundary figure is there; or move it to chapter 10, where recognising a gesture is the use.]
+- [ME] If kept: a classify mode in the example mapper app (label instead of sound), so the lab of
+  week 10 can show a boundary as well as a mapping.
+
 ## Added 2026-11-29, the cutting round
 
 The ten chapters were cut from 82,201 to 66,415 words (mean 6,642; the Sensing book's chapters
