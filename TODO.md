@@ -1,5 +1,14 @@
 # TODO
 
+## Added 2026-12-02, Getting ready
+
+- [ARJ] Seven public pages under "Getting ready" (accounts, laptop, terminal and Markdown, Git,
+  Python, consent), moved here from the course repository so that students can read them before
+  they are added. Two decisions taken as recommended, to confirm before pushing: media over 20 MB
+  go in the student's Research Catalogue exposition (`getting-ready.md`); the github.uio.no
+  sign-in route in `setup-git.md` (Git Credential Manager, else a personal access token) is still
+  to be tried from Windows, macOS and Linux before January.
+
 ## Added 2026-12-02, classification
 
 - [ARJ] The course is taught as if it were an arts school (Alexander, 2 December 2026). The

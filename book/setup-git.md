@@ -60,8 +60,7 @@ you to the course repository. Then, in Visual Studio Code:
    asks for a password. If a password is asked for, use a personal access token instead of your
    UiO password: on github.uio.no, your picture, Settings, Developer settings, Personal access
    tokens, a classic token with the "repo" box ticked. A token is a password: it goes into the
-   sign-in box and never into a file. [Teachers: try the sign-in on github.uio.no from Windows,
-   macOS and Linux before January and keep only the route that works.]
+   sign-in box and never into a file.
 4. Open the cloned folder when Visual Studio Code offers to.
 
 The same in a terminal:

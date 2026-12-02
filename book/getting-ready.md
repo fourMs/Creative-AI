@@ -52,5 +52,4 @@ not yours to install programs on. Then:
 The software for the media weeks (Audacity before week 5, a video editor before week 6, Blender
 before week 7) is listed in [Your laptop and software](laptop-and-software.md). Recording another person needs their written
 consent first: [Consent to record a person](consent.md). Media files larger than about 20 MB do not go in the repository;
-put them [Teachers: where? Recommended: in your exposition in the Research Catalogue, where the
-portfolio ends anyway] and link to them from your log.
+put them in your exposition in the Research Catalogue, where the portfolio ends anyway, and link to them from your log.
