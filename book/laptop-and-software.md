@@ -61,9 +61,16 @@ in where your prompts go, what they cost and what your laptop has to do.
 
 The local route shows what the other two hide: how large a model is, how fast it runs on your own
 machine, and what it can and cannot do at that size. Install Ollama from <https://ollama.com/> and
-pull one small model before week 2 [Teachers: choose the model and give its name and size here,
-after trying it on one ordinary laptop of each system; a model of 1 to 4 billion parameters should
-run in 8 GB of memory, unchecked]. If your laptop cannot run it, use the other two routes: nothing
+pull one small model before week 2:
+
+    ollama pull qwen3:1.7b
+
+It is a 1.4 GB download, uses about 2 GB of memory when it runs, and its weights are open under the
+Apache 2.0 licence. Try it with `ollama run qwen3:1.7b`. With 16 GB of memory or more, also try
+`qwen3:4b` (2.5 GB), which is better and slower, and which by default writes out its reasoning
+before it answers: a good thing to look at in itself. [Teachers: timed on 16 December 2026 on one
+fast laptop processor without a graphics card; still to be tried on an ordinary 8 GB laptop of each
+system before the course.] If your laptop cannot run it, use the other two routes: nothing
 the course assesses depends on the local one.
 
 ## When the laptop is not enough: Codespaces and Colab
