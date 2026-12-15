@@ -34,7 +34,7 @@ not yours to install programs on. Then:
 - [ ] Install Visual Studio Code from <https://code.visualstudio.com/>, with its Python and Jupyter
   extensions (the square icon on the left, then search).
 - [ ] Install Git, clone the course repository, make your folder and your first commit:
-  [Installing Git](setup-git.md).
+  [Git](git.md).
 - [ ] Install Python and the course environment: [Installing Python](setup-python.md).
 - [ ] Run the check at the end of [Installing Python](setup-python.md). It should end with "Ready for the labs."
 

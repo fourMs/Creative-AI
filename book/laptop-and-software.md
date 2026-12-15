@@ -30,7 +30,7 @@ A tablet or a Chromebook cannot run the notebooks: use GitHub Codespaces or Goog
 
 | Before | Program | Why | Where |
 | --- | --- | --- | --- |
-| week 1 | Git | keeps the history of your work | [Installing Git](setup-git.md) |
+| week 1 | Git | keeps the history of your work | [Git](git.md) |
 | week 1 | Visual Studio Code, with the Python and Jupyter extensions | the editor for everything | <https://code.visualstudio.com/> |
 | week 1 | Python 3.12 or newer, and the course environment | the notebooks | [Installing Python](setup-python.md) |
 | week 1 | Hermes or OpenCode, with your GPT UiO key | an agent that keeps your prompts at UiO | the course README |

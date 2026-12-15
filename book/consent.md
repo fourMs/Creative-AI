@@ -14,7 +14,7 @@ face of a real person is never made without this consent.
 Copy the text below, fill it in, and have the person sign it or answer "I agree" by e-mail. Keep the
 signed form or the e-mail yourself, outside the course repository, since it holds a name and a
 signature; note in your practice log that consent was given, without the person's details. The
-recording itself also stays out of the repository ([Working with Git](working-with-git.md)).
+recording itself also stays out of the repository ([Git](git.md)).
 
 This is a plain course template, not legal advice. For anything beyond coursework, for instance a
 recording you want to publish or use in research, follow UiO's guidance on privacy and research

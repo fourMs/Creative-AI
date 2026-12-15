@@ -14,7 +14,7 @@
   Python, consent), moved here from the course repository so that students can read them before
   they are added. Two decisions taken as recommended, to confirm before pushing: media over 20 MB
   go in the student's Research Catalogue exposition (`getting-ready.md`); the github.uio.no
-  sign-in in `setup-git.md` (Feide through the Git Credential Manager, else a personal access token,
+  sign-in in `git.md` (Feide through the Git Credential Manager, else a personal access token,
   since the UiO password does not work for Git with Feide) is still to be tried from Windows, macOS
   and Linux before January.
 
