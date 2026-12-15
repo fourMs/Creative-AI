@@ -66,6 +66,25 @@ after trying it on one ordinary laptop of each system; a model of 1 to 4 billion
 run in 8 GB of memory, unchecked]. If your laptop cannot run it, use the other two routes: nothing
 the course assesses depends on the local one.
 
+## When the laptop is not enough: Codespaces and Colab
+
+Two services run the course's tools on someone else's computer, and each has its own job.
+
+- **GitHub Codespaces is the backup for everything.** It is Visual Studio Code in the browser, with
+  the terminal and Copilot, on a virtual machine that builds the course environment by itself. Use it
+  if your laptop fails in week 1, or if it is a Chromebook, a tablet or a laptop you cannot install
+  on. GitHub Education includes free hours every month [Teachers: check the current quota].
+- **Google Colab is for borrowing power.** It runs a notebook in the browser with a free graphics
+  card for a few hours, which helps in the weeks with image and sound models, where an ordinary
+  laptop is slow. It needs a Google account and nothing installed.
+
+Neither can reach github.uio.no, where the course repository lives: both work with repositories on
+github.com, such as this textbook and your own copy of a starter. Work you hand in through the course
+repository goes through your laptop. Both also send your files to Microsoft or Google: that is fine
+for code and notebooks, but recordings of other people, which the consent rules cover from week 5,
+stay on your own machine. And the fully local route above does not belong in the cloud: without a
+laptop that can run it, you use the other two routes and lose nothing the course assesses.
+
 ## Accessibility
 
 The programs differ in how well they work with screen readers, magnification and keyboard-only
