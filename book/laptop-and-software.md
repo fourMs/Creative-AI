@@ -33,7 +33,8 @@ A tablet or a Chromebook cannot run the notebooks: use GitHub Codespaces or Goog
 | week 1 | Git | keeps the history of your work | [Installing Git](setup-git.md) |
 | week 1 | Visual Studio Code, with the Python and Jupyter extensions | the editor for everything | <https://code.visualstudio.com/> |
 | week 1 | Python 3.12 or newer, and the course environment | the notebooks | [Installing Python](setup-python.md) |
-| week 3 | Hermes, with your GPT UiO key | an agent that keeps your prompts at UiO | the course README |
+| week 1 | Hermes or OpenCode, with your GPT UiO key | an agent that keeps your prompts at UiO | the course README |
+| week 2, optional | Ollama, with one small model | a model that runs on your own laptop | below, and <https://ollama.com/> |
 | week 5 | Audacity | recording, editing and mixing sound | <https://www.audacityteam.org/> |
 | week 6 | Shotcut or Kdenlive | cutting video | <https://shotcut.org/>, <https://kdenlive.org/> |
 | week 7 | Blender | placing and fixing a 3D asset | <https://www.blender.org/> |
@@ -43,6 +44,27 @@ built on open-source code; VSCodium (<https://vscodium.com/>) is the fully open 
 Copilot. Blender is a large download, so install it at home before week 7 and
 not in the lab. Accounts the course asks for are in [Getting ready](getting-ready.md); tools that need other accounts are
 optional.
+
+## Three ways to reach a model
+
+The course uses three ways of reaching a language model, and you will try all three. They differ
+in where your prompts go, what they cost and what your laptop has to do.
+
+| | Fully local | GPT UiO | GitHub Copilot |
+| --- | --- | --- | --- |
+| What | an open-weight model in Ollama, on your laptop | the models UiO runs, through an agent in the terminal (Hermes or OpenCode) | Copilot Pro in Visual Studio Code, free through GitHub Education |
+| Where your prompts go | nowhere: they stay on the laptop | to UiO's servers | to GitHub and the companies whose models it uses |
+| Cost to you | nothing, but your laptop does the work and uses its battery | nothing; UiO pays | nothing while you are a student |
+| What it needs | 8 GB of memory and a few GB of disk for one small model | a GPT UiO key (the course README) | an approved GitHub Education application |
+| What it is good for | seeing how a small model behaves, working offline, material that must not leave the laptop | the agent work in the labs | help inside the editor while you read and change code |
+| Open? | code and weights open | the agent is open; the models are chosen by UiO | closed |
+
+The local route shows what the other two hide: how large a model is, how fast it runs on your own
+machine, and what it can and cannot do at that size. Install Ollama from <https://ollama.com/> and
+pull one small model before week 2 [Teachers: choose the model and give its name and size here,
+after trying it on one ordinary laptop of each system; a model of 1 to 4 billion parameters should
+run in 8 GB of memory, unchecked]. If your laptop cannot run it, use the other two routes: nothing
+the course assesses depends on the local one.
 
 ## Accessibility
 

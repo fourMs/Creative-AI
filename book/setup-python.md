@@ -88,6 +88,20 @@ Every line should say ok and the last one "Ready for the labs." Where a line say
 to do. Then open any week's `notebook.ipynb` in Visual Studio Code, choose `.venv` as the kernel at
 the top right, and run the first cell.
 
+## 4. Run Jupyter in the browser
+
+The same notebooks also open in Jupyter's own interface, in the browser, without Visual Studio Code.
+It is worth knowing both: Jupyter in the browser is what most tutorials, Colab and many research
+groups use, and it shows plainly what a notebook is, a page of cells talking to a Python running
+in a terminal. The course environment already has Jupyter. From the top of the course repository:
+
+    .venv/bin/jupyter notebook                        (macOS and Linux)
+    .venv\Scripts\jupyter notebook                    (Windows)
+
+A browser tab opens with the files of the repository. Open a week's `notebook.ipynb` and run the
+first cell. The terminal you started it from is the server: keep it open while you work, and stop
+it with Ctrl+C when you are done. `jupyter lab` starts the larger interface with the same files.
+
 ## When it goes wrong
 
 - "python is not recognised" on Windows: the PATH box in step 1 was not ticked. Run the installer
