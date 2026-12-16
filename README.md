@@ -4,9 +4,9 @@
 [![Link check](https://github.com/fourMs/Creative-AI/actions/workflows/linkcheck.yml/badge.svg)](https://github.com/fourMs/Creative-AI/actions/workflows/linkcheck.yml)
 [![Accessibility](https://github.com/fourMs/Creative-AI/actions/workflows/accessibility.yml/badge.svg)](https://github.com/fourMs/Creative-AI/actions/workflows/accessibility.yml)
 
-This is the source of the open textbook [Creative AI](https://fourms.github.io/Creative-AI/), written for a bachelor course at the University of Oslo that is open to students from every faculty. The book explains how generative AI works, shows how it is used in writing, image-making, music, video, code, 3D and games, and asks what stays human when machines can make things too. Each of its ten weeks pairs one data type with one AI strategy, from rules and chance on symbols and notes to hidden Markov models and reinforcement learning on motion, and follows three threads through all of them: authorship, ethics and cost. Every week ends in a lab that follows the same three moves: Explore, Reflect, Create.
+This is the source of the open textbook [Creative AI](https://fourms.github.io/Creative-AI/), written for the bachelor course [MUS2655 Creative AI](https://www.uio.no/studier/emner/hf/imv/MUS2655/index.html) at the University of Oslo. This is an introduction course to the topic, open to students from all faculties and study programs. The book is organised around 10 chapters that together introduce many of the core AI strategis (both rule- and learning-based) and how they can be applied to different types of data (numbers, text, images, audio, video). The chapters function as the theoretical foundations for the hands-on work in class.
 
-You do not need to program to read it, and you do not need an account to use any of the small [browser apps](https://fourms.github.io/Creative-AI/apps/) that come with it. If you are here for the content, start at [the book itself](https://fourms.github.io/Creative-AI/).
+If you are interested in reading the book, go here [the book itself](https://fourms.github.io/Creative-AI/). This repository is primarily interesting for those who want to know how the book is made. 
 
 ## Run locally
 
@@ -17,6 +17,8 @@ See the [wiki](https://github.com/fourMs/Creative-AI/wiki) for build instruction
 
 ## Credits
 
-Written and taught at [RITMO](https://www.uio.no/ritmo/english/) and the [fourMs Lab](https://www.uio.no/ritmo/english/research/labs/fourms/), University of Oslo, as part of the [MishMash](https://mishmash.no/) project. The textbook is released as Open Education under the [Creative Commons Attribution 4.0 (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/) licence, except where otherwise noted.
+Most of the prose was first drafted by various coding agents from Alexander Refsum Jensenius's notes and instructions. The chapters have been reworked multiple times by both humans and machines. From November 2027, Vincenzo Madaghiele and Jinyue (Arthur) Guo have contributed as well. The [overview](https://fourms.github.io/Creative-AI/#author-note) of the book gives the full account, with numbers from the commit history.
 
-Most of the prose was first drafted by coding agents from Alexander Refsum Jensenius's notes and instructions, and then read, cut, and revised by him; from 2027 Vincenzo Madaghiele and Jinyue Guo contribute as well. The agents also wrote the figure code, the web apps, and the checking scripts. The [overview](https://fourms.github.io/Creative-AI/#author-note) of the book gives the full account, with numbers from the commit history.
+The book was taught at [Department of Musicology](https://www.hf.uio.no/imv/english/), University of Oslo, using resources from the [fourMs Lab](https://www.uio.no/ritmo/english/research/labs/fourms/) and heavily inspired by research at [RITMO](https://www.uio.no/ritmo/english/) and [MishMash](https://mishmash.no/). 
+
+The textbook is released as Open Education under the [Creative Commons Attribution 4.0 (CC-BY-4.0)](https://creativecommons.org/licenses/by/4.0/) licence.
