@@ -112,6 +112,10 @@ def test_checker_flags_wrong_order_and_bad_cite_and_missing_figure():
     assert r.returncode == 1
     assert "order" in r.stdout and "Nope2020" in r.stdout and "missing.svg" in r.stdout, r.stdout
 
+def test_checker_flags_bare_anchor_link():
+    r = _run_checker(CHAPTER_OK + "\nSee [the strategy](#strategy).\n")
+    assert r.returncode == 1 and "bare link (#strategy)" in r.stdout, r.stdout
+
 def test_checker_skips_template_for_non_chapters():
     page = CHAPTER_OK.replace('title: "3. Good chapter"', 'title: "Tools"').split("## A critical look")[0]
     r = _run_checker(page)

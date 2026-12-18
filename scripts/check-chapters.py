@@ -70,6 +70,8 @@ def check(book):
                 problems.append(f"{rel}: label ({label})= is also in {labels[label]}; labels are book-wide")
             labels[label] = rel
         links.extend((rel, f, anchor) for f, anchor in LINK_RE.findall(text))
+        for anchor in re.findall(r"\]\(#([a-z0-9-]+)\)", text):
+            problems.append(f"{rel}: bare link (#{anchor}); write {rel}#{anchor}, the link check reads a bare anchor as dead")
         if not TITLE_RE.search(text):
             continue
         pos = -1
