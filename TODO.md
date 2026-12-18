@@ -57,6 +57,13 @@ course folder's `resources/log.md`; the open questions from each chapter are in 
 - [ME] If kept: a classify mode in the example mapper app (label instead of sound), so the lab of
   week 10 can show a boundary as well as a mapping.
 
+## Added 2026-12-18, towards Sensing Sound and Music
+
+Chapters 2 to 10 now carry their depth in Dig deeper dropdowns (44 in the book) and have five
+exercise boxes each, with sub-headings in place of bold run-in labels and "we" at the rate of the
+Sensing book; chapter 1 is left as Alexander wrote it. Agent-edited and not read by ARJ. The points
+to check while reading are in the course folder's `resources/todo.md`.
+
 ## Added 2026-11-29, the cutting round
 
 The ten chapters were cut from 82,201 to 66,415 words (mean 6,642; the Sensing book's chapters
