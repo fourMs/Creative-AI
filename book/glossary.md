@@ -9,9 +9,6 @@ This page collects the technical vocabulary of the book in one place, as a looku
 Adversarial training
 : Training two networks against each other: a generator that makes samples and a judge, the discriminator, that tries to tell them from real data, so that each improves because the other does. Since a generator can be trained against any judge, a detector included, it is also the reason that detecting fakes is an arms race.
 
-Aesthetic control
-: The precision with which a person can steer a generative system towards the artefact they actually want. Sampler settings, conditioning, and reference material are the layers of a pipeline that give a maker this control.
-
 Agent
 : A system given a goal that chooses its own steps, calling tools in a loop of plan, act, and observe until a stopping condition is met.
 
@@ -77,9 +74,6 @@ Coding assistant
 
 Collaborator
 : A generative system framed as a participant in an open-ended process rather than a machine that executes a command. Agents shift the framing from executor towards collaborator.
-
-Collecting society
-: An organisation that registers works, matches a use to an owner, and distributes royalties on behalf of authors and performers. Its work depends on ownership databases that are incomplete and inconsistent across countries.
 
 Combinational creativity
 : Margaret Boden's first kind of creativity: putting familiar ideas together in unfamiliar ways.
@@ -162,9 +156,6 @@ Encoder
 End-frame conditioning
 : Giving a video model the last frame of a shot as well as the first, so that it has a destination to interpolate towards instead of inventing where the shot goes.
 
-Ethical authorship
-: The question of who is the author when a model trained on millions of other people's work assists a maker. It is also the question of what that maker owes the people whose work trained the model, their audience, and themselves in how they describe the result.
-
 Evolutionary algorithm (genetic algorithm)
 : A search method that keeps a population of candidate solutions, scores them, and repeatedly makes a new population by copying the better ones with small random changes and recombinations.
 
@@ -178,7 +169,7 @@ Exploratory creativity
 : Margaret Boden's second kind of creativity: moving around inside an existing conceptual space and finding what it already allows.
 
 Exposition
-: The Research Catalogue's name for a web page that holds a piece of work and the thinking around it together, as embedded media, text, and the links between them. The portfolio exam in this course is handed in as an exposition.
+: The Research Catalogue's name for a web page that holds a piece of work and the thinking around it together, as embedded media, text, and the links between them.
 
 Extended mind
 : The philosophical claim, proposed by Clark and Chalmers, that a cognitive process does not stop at the skin. An external resource that is reliably available, readily used, and trusted the way memory is trusted counts as part of the cognitive system rather than an input to it.
@@ -197,9 +188,6 @@ Fitting
 
 Five layers
 : The book's framework for separating what kind of question a claim about a generative system is asking: data, model, interface, practice, and culture.
-
-Flocking
-: A rule-based method in which each member of a group follows a few local rules, such as keeping apart from close neighbours, matching their heading, and moving towards their centre. The motion of the whole flock is written nowhere and arises from the rules.
 
 Flow matching
 : A generative method closely related to diffusion but with a simpler training objective, powering several of the strongest image and video models released from 2024 onwards.
@@ -248,9 +236,6 @@ Inference
 
 Inpainting
 : Regenerating only a masked region of an image while leaving the rest of the pixels alone, using the same denoising process a diffusion model uses to generate from scratch.
-
-Intentionality
-: The question of why a person is making a particular piece of work, since a model can produce many variations cheaply but cannot tell which of them the maker actually meant.
 
 Interactive evolution
 : An evolutionary loop in which a person, rather than a written fitness function, selects which candidates survive; used to breed images, shapes, and sounds by eye.
@@ -419,9 +404,6 @@ Real-time
 
 Recurrent network
 : A network architecture that passes a running summary from one time step to the next, the standard architecture for text and audio until displaced by transformers around 2018.
-
-Recursive subdivision
-: Repeatedly splitting a shape, such as a rectangle, into smaller pieces according to a rule, until a stopping condition is reached. It is a classic technique for generating layouts and textures procedurally.
 
 Reinforcement learning
 : Learning in which nobody supplies examples of the right answer. A system acts, receives a reward, and adjusts its behaviour to earn more of it over many attempts.

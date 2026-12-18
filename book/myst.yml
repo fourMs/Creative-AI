@@ -38,7 +38,6 @@ project:
         - file: consent.md
     - file: tips-and-tricks.ipynb
     - file: tools.md
-    - file: exposition.md
     - file: glossary.md
 
 site:

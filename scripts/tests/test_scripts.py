@@ -52,15 +52,11 @@ MishMash.
 Rules.
 
 (threads)=
-## Threads: authorship, ethics and cost
+## Some reflections
 
-**Authorship.** Who.
+### Authorship
 
-## This week's lab: Explore, Reflect, Create
-
-### Explore
-### Reflect
-### Create
+Who.
 
 ## A critical look: is this real?
 
@@ -72,6 +68,10 @@ Summary.
 ```{admonition} Questions
 :class: question
 1. Q?
+2. Q?
+3. Q?
+4. Q?
+5. Q?
 ```
 
 :::{seealso} Further reading
@@ -98,15 +98,22 @@ def test_checker_accepts_good_chapter():
     r = _run_checker(CHAPTER_OK)
     assert r.returncode == 0, r.stdout + r.stderr
 
-def test_checker_flags_wrong_lab_order_and_bad_cite_and_missing_figure():
-    bad = CHAPTER_OK.replace("### Explore\n### Reflect\n### Create", "### Reflect\n### Explore\n### Create")
+def test_checker_flags_course_sections_question_count_and_long_summary():
+    bad = CHAPTER_OK.replace("## A critical look", "## This week's lab: Explore, Reflect, Create\n\nDo this.\n\n## A critical look")
+    bad = bad.replace("5. Q?\n", "5. Q?\n6. Q?\n").replace("Summary.", "word " * 151)
+    r = _run_checker(bad)
+    assert r.returncode == 1
+    assert "belongs in Canvas" in r.stdout and "6 questions" in r.stdout and "151 words" in r.stdout, r.stdout
+
+def test_checker_flags_wrong_order_and_bad_cite_and_missing_figure():
+    bad = CHAPTER_OK.replace(":::{seealso} Further reading", ":::{seealso} More").replace("## A critical look", ":::{seealso} Further reading\n- x\n:::\n\n## A critical look", 1)
     bad += "\nSee [@Nope2020].\n\n```{figure} figures/x/missing.svg\n:alt: a\nCaption.\n```\n"
     r = _run_checker(bad)
     assert r.returncode == 1
     assert "order" in r.stdout and "Nope2020" in r.stdout and "missing.svg" in r.stdout, r.stdout
 
 def test_checker_skips_template_for_non_chapters():
-    page = CHAPTER_OK.replace('title: "3. Good chapter"', 'title: "Tools"').split("## This week")[0]
+    page = CHAPTER_OK.replace('title: "3. Good chapter"', 'title: "Tools"').split("## A critical look")[0]
     r = _run_checker(page)
     assert r.returncode == 0, r.stdout
 

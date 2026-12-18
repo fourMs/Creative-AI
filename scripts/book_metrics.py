@@ -31,7 +31,7 @@ CHAPTERS = ["intro", "introduction", "how-it-works", "language", "images", "soun
             "spatial", "code", "multimodal", "body", "course", "tips-and-tricks"]
 
 
-PAGES = ["tools.md", "exposition.md"]   # searched for glossary terms, not measured
+PAGES = ["tools.md", "getting-ready.md"]   # searched for glossary terms, not measured
 
 CORE = "--core" in sys.argv   # main-flow prose only: no dropdowns, exercises, summaries, questions, or reading boxes
 

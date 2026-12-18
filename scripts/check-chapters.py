@@ -1,22 +1,24 @@
 #!/usr/bin/env python3
-"""Check every TOC file against the chapter template, cite keys, and figure paths.
+"""Check every TOC file: the closing parts of each chapter, cite keys, figure paths and links.
 
 Usage: python scripts/check-chapters.py [--book book]
 Exit 0 when clean; otherwise print `file: problem` lines and exit 1.
 """
 import argparse, json, os, re, sys
 
+# The closing parts of a weekly chapter, in order. The rest of a chapter is free.
 ORDERED = [
-    "## This week's strategy:",
-    "## Threads: authorship, ethics and cost",
-    "## This week's lab: Explore, Reflect, Create",
-    "### Explore", "### Reflect", "### Create",
     "## A critical look:",
     "```{admonition} Chapter summary",
     "```{admonition} Questions",
     ":::{seealso} Further reading",
     ":::{tip} Explore interactively",
 ]
+# Tasks, assignments and the exam live in Canvas, not in the book.
+COURSE_ONLY = ["## This week's lab", "### Explore (about", "### Reflect (about", "### Create (about"]
+QUESTIONS = 5
+SUMMARY_MAX_WORDS = 150
+BLOCK_RE = r"```\{admonition\} %s\n(?::[a-z]+:[^\n]*\n)*(.*?)```"
 SPOTLIGHT = ":::{admonition} Research spotlight"
 CITE_RE = re.compile(r"\[@([^\]]+)\]")
 FIG_RE = re.compile(r"(?:\{figure\}|\{image\}|\]\()\s*(figures/[^\s\)]+)")
@@ -77,9 +79,21 @@ def check(book):
                 problems.append(f"{rel}: missing or out of order marker {marker!r} (template order)")
             else:
                 pos = at
-        lab = text.find(ORDERED[2]); spot = text.find(SPOTLIGHT)
-        if spot == -1 or (lab != -1 and spot > lab):
-            problems.append(f"{rel}: Research spotlight missing or after the lab")
+        if SPOTLIGHT not in text:
+            problems.append(f"{rel}: Research spotlight missing")
+        for marker in COURSE_ONLY:
+            if marker in text:
+                problems.append(f"{rel}: course-only section {marker!r} belongs in Canvas, not in the book")
+        m = re.search(BLOCK_RE % "Questions", text, re.S)
+        if m:
+            n = len(re.findall(r"^\d+\.\s", m.group(1), re.M))
+            if n != QUESTIONS:
+                problems.append(f"{rel}: {n} questions, expected {QUESTIONS}")
+        m = re.search(BLOCK_RE % "Chapter summary", text, re.S)
+        if m:
+            n = len(m.group(1).split())
+            if n > SUMMARY_MAX_WORDS:
+                problems.append(f"{rel}: chapter summary is {n} words, at most {SUMMARY_MAX_WORDS}")
     for rel, f, anchor in links:
         if labels.get(anchor) != f:
             problems.append(f"{rel}: link to {f}#{anchor} does not match a label in that file")

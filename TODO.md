@@ -1,5 +1,28 @@
 # TODO
 
+## Added 2026-12-18, the book apart from the course
+
+The sweep after Alexander's edits of the front page and chapter 1: labs, assignments and the exam
+are out of the book (sources for Canvas in the course folder, `canvas/labs/` and
+`canvas/from-book/`), chapters 2 to 10 are tightened to match chapter 1, every chapter has a short
+summary and five questions, and the checker checks the closing parts only. The account is in the
+course folder's `resources/log.md`; the open questions from each chapter are in its
+`resources/todo.md`. Agent-edited and not read by ARJ.
+
+- [ARJ] The grid on the front page still has the columns "Thread case" and "Lab (90 min)", and the
+  diagram under it still shows Explore, Reflect, Create and Log. [Drop the Lab column and the Log
+  box, recommended, and rename "Thread case" to "Reflection"; you edited that table by hand, so it
+  is left as you had it.]
+- [ARJ] The heading "This week's strategy: …" is kept in all ten chapters, as in your chapter 1.
+  [Keep, recommended; "The strategy: …" would read better for someone outside the course.]
+- [ARJ] `exposition.md` and its outline are no longer in the book, and "How the course works"
+  keeps pedagogy, a line on academic integrity and the reading list. The "Getting ready" pages
+  still mention the portfolio and the course repository. [Leave them, recommended, since they are
+  the setup pages for the course; or move them to Canvas as well.]
+- [ARJ] Superseded by this round, to delete when read: below, "Read the two new fixed sections",
+  "Length", the two items under "AI on non-creative tasks", "In the overview the signed author's
+  note…", and the overview items on ECTS and the catalogue description.
+
 ## Added 2026-12-02, several authors
 
 - [ARJ] The book no longer says "I": the author's note speaks of "our" use, names Alexander in the
