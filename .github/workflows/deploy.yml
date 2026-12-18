@@ -41,6 +41,9 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
+        with:
+          # The author's note on the front page prints commit counts, so the build needs the whole history.
+          fetch-depth: 0
 
       - name: Setup Pages
         uses: actions/configure-pages@v6
@@ -70,6 +73,9 @@ jobs:
 
       - name: Check prose style (report-only)
         run: python scripts/check-style.py || true
+
+      - name: Measure who did what from the commit history
+        run: python scripts/authorship_stats.py
 
       - name: Build Jupyter Book HTML
         run: |

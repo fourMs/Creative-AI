@@ -2,8 +2,9 @@
 """Who did what, measured from the commit history (run: .venv/bin/python scripts/authorship_stats.py).
 
 Writes book/data/authorship.json, which the overview's author's note prints. The numbers are
-never typed into the prose. CI checks out one commit only, so the file is made locally and
-committed; run the script again before a release.
+never typed into the prose. The deploy workflow checks out the whole history and runs this script
+before every build, so the published page is always current; the committed file is what a local
+build prints, and it is refreshed by running the script.
 """
 import json
 import re
