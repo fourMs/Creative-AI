@@ -29,7 +29,7 @@ def describe(folder):
     title = html.unescape(re.search(r"<title>(.*?)</title>", t, re.S).group(1)).strip()
     m = re.search(r"<h1[^>]*>.*?</h1>\s*<p[^>]*>(.*?)</p>", t, re.S)
     intro = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", m.group(1)))).strip() if m else ""
-    first = re.split(r"(?<=[.?])\s", intro, maxsplit=1)[0]
+    first = re.split(r"(?<!\bDr\.)(?<!\bMr\.)(?<!\bMs\.)(?<=[.?])\s", intro, maxsplit=1)[0]
     return title, first
 
 

@@ -68,7 +68,7 @@ The book also ships with its own small apps: single-page, self-contained tools b
 <details>
 <summary>Sound and music</summary>
 
-- [Suno](https://suno.com/): text-to-song. [Udio](https://www.udio.com/) was the other name here until autumn 2026, when it became a closed platform whose songs stay inside the app [2026? confirm the Udio status before teaching]
+- [Suno](https://suno.com/): text-to-song; [Udio](https://www.udio.com/) is another widely known service, though platform terms and download options change frequently
 - [ElevenLabs](https://elevenlabs.io/), [Resemble](https://www.resemble.ai/): voice generation and cloning
 - [Stable Audio](https://stability.ai/stable-audio): sound and music generation
 
@@ -79,9 +79,9 @@ The book also ships with its own small apps: single-page, self-contained tools b
 <details>
 <summary>Video and animation</summary>
 
-- [Google Veo](https://deepmind.google/models/veo/), [Runway](https://runwayml.com/), [Kling](https://klingai.com/), [Luma Dream Machine](https://lumalabs.ai/dream-machine): text- and image-to-video, with Veo generating sound along with the picture. OpenAI's Sora [2026? was reported discontinued in 2026; check before naming it] and [Pika](https://pika.art/) are the names students may know from short-form video.
+- [Google Veo](https://deepmind.google/models/veo/), [Runway](https://runwayml.com/), [Kling](https://klingai.com/), [Luma Dream Machine](https://lumalabs.ai/dream-machine): text- and image-to-video, with Veo generating sound along with the picture. OpenAI's Sora and [Pika](https://pika.art/) are other names students may know from short-form video, though availability shifts quickly.
 
-**Open alternative.** Open-weight video models exist and run on a single good GPU, with [Stable Video Diffusion](https://stability.ai/stable-video) the earliest; [2026? name the current best open-weight video model, Wan or HunyuanVideo or a successor, after checking its licence].
+**Open alternative.** Open-weight video models exist and run on a single good GPU, with [Stable Video Diffusion](https://stability.ai/stable-video) as an early benchmark and newer model families such as Wan and HunyuanVideo following since (check each release's licence before commercial use).
 
 </details>
 

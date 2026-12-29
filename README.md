@@ -13,11 +13,13 @@ If you are interested in reading the book, go here [the book itself](https://fou
     cd book
     jupyter book start
 
+There is also a short [contributing guide](CONTRIBUTING.md) if you spot an error or want to suggest an improvement.
+
 See the [wiki](https://github.com/fourMs/Creative-AI/wiki) for build instructions, the checks, the app conventions, and the chapter template.
 
 ## Credits
 
-Most of the prose was first drafted by various coding agents from Alexander Refsum Jensenius's notes and instructions. The chapters have been reworked multiple times by both humans and machines. From November 2027, Vincenzo Madaghiele and Jinyue (Arthur) Guo have contributed as well. The [overview](https://fourms.github.io/Creative-AI/#author-note) of the book gives the full account, with numbers from the commit history.
+Most of the prose was first drafted by various coding agents from Alexander Refsum Jensenius's notes and instructions. The chapters have been reworked multiple times by both humans and machines. From November 2026, Vincenzo Madaghiele and Jinyue (Arthur) Guo have contributed as well. The [overview](https://fourms.github.io/Creative-AI/#author-note) of the book gives the full account, with numbers from the commit history.
 
 The book was taught at [Department of Musicology](https://www.hf.uio.no/imv/english/), University of Oslo, using resources from the [fourMs Lab](https://www.uio.no/ritmo/english/research/labs/fourms/) and heavily inspired by research at [RITMO](https://www.uio.no/ritmo/english/) and [MishMash](https://mishmash.no/). 
 

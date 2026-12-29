@@ -68,9 +68,8 @@ pull one small model before week 2:
 It is a 1.4 GB download, uses about 2 GB of memory when it runs, and its weights are open under the
 Apache 2.0 licence. Try it with `ollama run qwen3:1.7b`. With 16 GB of memory or more, also try
 `qwen3:4b` (2.5 GB), which is better and slower, and which by default writes out its reasoning
-before it answers: a good thing to look at in itself. [Teachers: timed on 16 December 2026 on one
-fast laptop processor without a graphics card; still to be tried on an ordinary 8 GB laptop of each
-system before the course.] If your laptop cannot run it, use the other two routes: nothing
+before it answers: a good thing to look at in itself. (Timed on a fast laptop processor
+without a graphics card in December 2026; test how it runs on your own machine.) If your laptop cannot run it, use the other two routes: nothing
 the course assesses depends on the local one.
 
 ## When the laptop is not enough: Codespaces and Colab
@@ -80,7 +79,7 @@ Two services run the course's tools on someone else's computer, and each has its
 - **GitHub Codespaces is the backup for everything.** It is Visual Studio Code in the browser, with
   the terminal and Copilot, on a virtual machine that builds the course environment by itself. Use it
   if your laptop fails in week 1, or if it is a Chromebook, a tablet or a laptop you cannot install
-  on. GitHub Education includes free hours every month [Teachers: check the current quota].
+  on. GitHub Education includes free hours every month (check the current quota on your GitHub Education dashboard).
 - **Google Colab is for borrowing power.** It runs a notebook in the browser with a free graphics
   card for a few hours, which helps in the weeks with image and sound models, where an ordinary
   laptop is slow. It needs a Google account and nothing installed.

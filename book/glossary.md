@@ -24,6 +24,9 @@ Alt text
 Anarchive
 : A computational memory that holds no fixed documents but continuously reorganises cultural traces into new generative forms, a term used by Pierre Cassou-Noguès and Gwenola Wagon. Chapter 5 uses it for the latent space of a trained model, where provenance is unstable and meaning is relational rather than documentary.
 
+API (application programming interface)
+: A structured doorway that lets a program send requests to a model over a network and receive replies as plain data, rather than going through a chat website. Access is usually controlled with a secret API key tied to an account and billing quota.
+
 Attention
 : The mechanism in a transformer that lets every element of a sequence look at every other element. It is what allows a model to relate a word at the end of a paragraph to one at the beginning.
 
@@ -219,6 +222,9 @@ H-creativity
 Hallucination
 : A fluent, confident output that is false, a direct consequence of training a model to produce plausible rather than true text.
 
+Harness
+: The software scaffolding that runs around a model: its system prompt, context manager, tool interfaces, retry loop, and safety checks. Two products using the same underlying model can behave very differently because their harnesses differ.
+
 Hidden Markov model
 : A model that treats what it observes, such as sound or motion, as produced by a sequence of states it cannot observe, and works out the most probable sequence. It carried speech recognition for decades and is still used to follow a score or a gesture in real time.
 
@@ -236,6 +242,9 @@ Inference
 
 Inpainting
 : Regenerating only a masked region of an image while leaving the rest of the pixels alone, using the same denoising process a diffusion model uses to generate from scratch.
+
+Integrated development environment (IDE)
+: Software that brings a code editor, a project file tree, a terminal, and debugging tools together in one window, such as Visual Studio Code or Cursor. An assistant inside an IDE can read open files and run commands directly, unlike a standalone browser chat window.
 
 Interactive evolution
 : An evolutionary loop in which a person, rather than a written fitness function, selects which candidates survive; used to breed images, shapes, and sounds by eye.
@@ -396,17 +405,29 @@ Procedural generation
 Prompt
 : The text (and sometimes images or audio) given to a model to condition its output; the main interface of current generative tools.
 
+Prompt injection
+: An attack in which untrusted text read by a model, such as a webpage or document, contains hidden instructions that redirect the model away from the user's brief. It happens because the model treats instructions and data inside the same context window.
+
 Provenance
 : A record of where a piece of media came from and how it was made. Because a trained model holds no documents to trace an output back to, provenance has to be supplied by the maker rather than retrieved from the system.
 
+Quantisation
+: Shrinking a trained model by rounding its parameters from high-precision numbers down to fewer bits, such as 4 or 8 bits instead of 16 or 32, so the model fits into laptop memory with a modest loss in quality.
+
 Real-time
 : Responding within milliseconds, so that a person can steer a system while it runs, as with an instrument. It is contrasted with offline.
+
+Reasoning model
+: A language model trained to generate intermediate thinking tokens before its visible reply, trading extra wait time and energy at inference for stronger multi-step logic, planning, and debugging.
 
 Recurrent network
 : A network architecture that passes a running summary from one time step to the next, the standard architecture for text and audio until displaced by transformers around 2018.
 
 Reinforcement learning
 : Learning in which nobody supplies examples of the right answer. A system acts, receives a reward, and adjusts its behaviour to earn more of it over many attempts.
+
+Retrieval-augmented generation (RAG)
+: A technique that searches an external collection of documents for passages relevant to a user's question and inserts them into the prompt at inference time, so the model can answer from current or private sources without retraining.
 
 Rule-based system
 : A generative or reasoning system whose behaviour is written out by hand as explicit rules, grammars, or constraints rather than learned from data.
@@ -467,6 +488,9 @@ Tokeniser
 
 Tool (AI product)
 : A product built around one or more models, adding an interface, a system prompt, safety filters, and often retrieval, stored memory, or tool calls, together with a data policy and a price. The tool, rather than the model inside it, decides what happens to what you type.
+
+Tool calling
+: The mechanism by which a language model uses external tools. Instead of clicking or running anything directly, the model writes a structured text request naming a tool and its inputs, and the harness executes it and pastes the result back into the context window.
 
 Top-k and top-p
 : Settings, in text models, that restrict a draw to the most likely candidates, either the best k of them or the smallest set whose probabilities sum to p. This stops a model from occasionally sampling nonsense from the far tail.

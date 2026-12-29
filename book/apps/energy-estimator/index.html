@@ -88,10 +88,13 @@
     <label for="taskType">Task type</label>
     <select id="taskType">
       <option value="classification">Text classification</option>
+      <option value="localSmall">Small local text model (laptop)</option>
       <option value="short" selected>Text generation, short</option>
       <option value="long">Text generation, long</option>
       <option value="image">Image generation</option>
+      <option value="audio">Audio generation, 30 seconds</option>
       <option value="imageHires">Image generation, high resolution</option>
+      <option value="spatial">3D scene fitting (1 scene, GPU)</option>
       <option value="video">Video, 5 seconds</option>
     </select>
 
@@ -131,6 +134,11 @@
             <td>Luccioni, Jernite &amp; Strubell 2024, measured range for classification tasks.</td>
           </tr>
           <tr>
+            <th scope="row"><label for="wh-localSmall">Small local text model, laptop (Wh/query)</label></th>
+            <td class="numcell"><input type="number" id="wh-localSmall" min="0" step="0.001" value="0.02"/></td>
+            <td><span class="tag">Estimate</span>laptop processor drawing about 20 W for 3 to 4 seconds (no data-centre cooling water applies locally).</td>
+          </tr>
+          <tr>
             <th scope="row"><label for="wh-short">Text generation, short (Wh/query)</label></th>
             <td class="numcell"><input type="number" id="wh-short" min="0" step="0.001" value="0.05"/></td>
             <td>Luccioni, Jernite &amp; Strubell 2024, measured range for short text generation.</td>
@@ -149,6 +157,16 @@
             <th scope="row"><label for="wh-imageHires">Image generation, high resolution (Wh/query)</label></th>
             <td class="numcell"><input type="number" id="wh-imageHires" min="0" step="0.5" value="10"/></td>
             <td><span class="tag">Extrapolation</span>not directly measured by Luccioni et al. 2024; scaled up from their per-pixel image-generation figures.</td>
+          </tr>
+          <tr>
+            <th scope="row"><label for="wh-audio">Audio generation, 30 seconds (Wh/query)</label></th>
+            <td class="numcell"><input type="number" id="wh-audio" min="0" step="0.5" value="8"/></td>
+            <td><span class="tag">Estimate</span>not directly measured by Luccioni et al. 2024; order-of-magnitude figure for a server-side music generator.</td>
+          </tr>
+          <tr>
+            <th scope="row"><label for="wh-spatial">3D scene fitting, 1 scene on GPU (Wh/query)</label></th>
+            <td class="numcell"><input type="number" id="wh-spatial" min="0" step="1" value="50"/></td>
+            <td><span class="tag">Estimate</span>chapter 7 calculation: one graphics card drawing 300 W for 10 minutes equals 50 Wh.</td>
           </tr>
           <tr>
             <th scope="row"><label for="wh-video">Video, 5 seconds (Wh/query)</label></th>
@@ -219,10 +237,13 @@
 
   var DEFAULTS = {
     'wh-classification': 0.002,
+    'wh-localSmall': 0.02,
     'wh-short': 0.05,
     'wh-long': 0.5,
     'wh-image': 3,
+    'wh-audio': 8,
     'wh-imageHires': 10,
+    'wh-spatial': 50,
     'wh-video': 100,
     'grid-norway': 30,
     'grid-eu': 250,
@@ -234,18 +255,24 @@
 
   var TASK_LABELS = {
     classification: 'Text classification',
+    localSmall: 'Small local text model (laptop)',
     short: 'Text generation, short',
     long: 'Text generation, long',
     image: 'Image generation',
+    audio: 'Audio generation, 30 seconds',
     imageHires: 'Image generation, high resolution',
+    spatial: '3D scene fitting (1 scene, GPU)',
     video: 'Video, 5 seconds'
   };
   var TASK_TO_WH_ID = {
     classification: 'wh-classification',
+    localSmall: 'wh-localSmall',
     short: 'wh-short',
     long: 'wh-long',
     image: 'wh-image',
+    audio: 'wh-audio',
     imageHires: 'wh-imageHires',
+    spatial: 'wh-spatial',
     video: 'wh-video'
   };
   var GRID_LABELS = { norway: 'Norway (hydro)', eu: 'EU average', coal: 'Coal-heavy' };
