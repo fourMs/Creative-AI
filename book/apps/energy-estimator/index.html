@@ -92,7 +92,6 @@
       <option value="short" selected>Text generation, short</option>
       <option value="long">Text generation, long</option>
       <option value="image">Image generation</option>
-      <option value="audio">Audio generation, 30 seconds</option>
       <option value="imageHires">Image generation, high resolution</option>
       <option value="spatial">3D scene fitting (1 scene, GPU)</option>
       <option value="video">Video, 5 seconds</option>
@@ -157,11 +156,6 @@
             <th scope="row"><label for="wh-imageHires">Image generation, high resolution (Wh/query)</label></th>
             <td class="numcell"><input type="number" id="wh-imageHires" min="0" step="0.5" value="10"/></td>
             <td><span class="tag">Extrapolation</span>not directly measured by Luccioni et al. 2024; scaled up from their per-pixel image-generation figures.</td>
-          </tr>
-          <tr>
-            <th scope="row"><label for="wh-audio">Audio generation, 30 seconds (Wh/query)</label></th>
-            <td class="numcell"><input type="number" id="wh-audio" min="0" step="0.5" value="8"/></td>
-            <td><span class="tag">Estimate</span>not directly measured by Luccioni et al. 2024; order-of-magnitude figure for a server-side music generator.</td>
           </tr>
           <tr>
             <th scope="row"><label for="wh-spatial">3D scene fitting, 1 scene on GPU (Wh/query)</label></th>
@@ -241,7 +235,6 @@
     'wh-short': 0.05,
     'wh-long': 0.5,
     'wh-image': 3,
-    'wh-audio': 8,
     'wh-imageHires': 10,
     'wh-spatial': 50,
     'wh-video': 100,
@@ -259,7 +252,6 @@
     short: 'Text generation, short',
     long: 'Text generation, long',
     image: 'Image generation',
-    audio: 'Audio generation, 30 seconds',
     imageHires: 'Image generation, high resolution',
     spatial: '3D scene fitting (1 scene, GPU)',
     video: 'Video, 5 seconds'
@@ -270,7 +262,6 @@
     short: 'wh-short',
     long: 'wh-long',
     image: 'wh-image',
-    audio: 'wh-audio',
     imageHires: 'wh-imageHires',
     spatial: 'wh-spatial',
     video: 'wh-video'
