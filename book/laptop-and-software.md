@@ -79,7 +79,8 @@ Two services run the course's tools on someone else's computer, and each has its
 - **GitHub Codespaces is the backup for everything.** It is Visual Studio Code in the browser, with
   the terminal and Copilot, on a virtual machine that builds the course environment by itself. Use it
   if your laptop fails in week 1, or if it is a Chromebook, a tablet or a laptop you cannot install
-  on. GitHub Education includes free hours every month (check the current quota on your GitHub Education dashboard).
+  on. Every personal account includes free hours each month, and a verified student account more: 120 and 180
+  core-hours in December 2026, where an hour on the smallest machine, with 2 cores, counts as 2.
 - **Google Colab is for borrowing power.** It runs a notebook in the browser with a free graphics
   card for a few hours, which helps in the weeks with image and sound models, where an ordinary
   laptop is slow. It needs a Google account and nothing installed.

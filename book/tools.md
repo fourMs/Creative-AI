@@ -68,7 +68,7 @@ The book also ships with its own small apps: single-page, self-contained tools b
 <details>
 <summary>Sound and music</summary>
 
-- [Suno](https://suno.com/): text-to-song; [Udio](https://www.udio.com/) is another widely known service, though platform terms and download options change frequently
+- [Suno](https://suno.com/): text-to-song; [Udio](https://www.udio.com/), the other well-known name, stopped downloads in October 2025 as part of a settlement with a record label
 - [ElevenLabs](https://elevenlabs.io/), [Resemble](https://www.resemble.ai/): voice generation and cloning
 - [Stable Audio](https://stability.ai/stable-audio): sound and music generation
 
@@ -79,9 +79,9 @@ The book also ships with its own small apps: single-page, self-contained tools b
 <details>
 <summary>Video and animation</summary>
 
-- [Google Veo](https://deepmind.google/models/veo/), [Runway](https://runwayml.com/), [Kling](https://klingai.com/), [Luma Dream Machine](https://lumalabs.ai/dream-machine): text- and image-to-video, with Veo generating sound along with the picture. OpenAI's Sora and [Pika](https://pika.art/) are other names students may know from short-form video, though availability shifts quickly.
+- [Google Veo](https://deepmind.google/models/veo/), [Runway](https://runwayml.com/), [Kling](https://klingai.com/), [Luma Dream Machine](https://lumalabs.ai/dream-machine): text- and image-to-video, with Veo generating sound along with the picture. [Pika](https://pika.art/) is another name students may know from short-form video, as is OpenAI's Sora, which was discontinued in 2026.
 
-**Open alternative.** Open-weight video models exist and run on a single good GPU, with [Stable Video Diffusion](https://stability.ai/stable-video) as an early benchmark and newer model families such as Wan and HunyuanVideo following since (check each release's licence before commercial use).
+**Open alternative.** Open-weight video models exist and run on a single good GPU, with [Stable Video Diffusion](https://stability.ai/stable-video) as an early benchmark and newer model families such as Wan and HunyuanVideo following since. The licences differ: the open Wan releases are under Apache 2.0, while the HunyuanVideo licence excludes use in the EU and the UK, so check each release before using it.
 
 </details>
 

@@ -51,6 +51,30 @@ MishMash.
 
 Rules.
 
+```{exercise} Try 1
+:label: exercise-try-1
+
+Do it. What happened?
+```
+
+```{exercise} Try 2
+:label: exercise-try-2
+
+Do it. What happened?
+```
+
+```{exercise} Try 3
+:label: exercise-try-3
+
+Do it. What happened?
+```
+
+```{exercise} Try 4
+:label: exercise-try-4
+
+Do it. What happened?
+```
+
 (threads)=
 ## Some reflections
 
@@ -104,6 +128,15 @@ def test_checker_flags_course_sections_question_count_and_long_summary():
     r = _run_checker(bad)
     assert r.returncode == 1
     assert "belongs in Canvas" in r.stdout and "6 questions" in r.stdout and "151 words" in r.stdout, r.stdout
+
+def test_checker_flags_too_few_exercises_and_course_wording_from_chapter_2():
+    bad = CHAPTER_OK.replace("```{exercise} Try 4", "```{note} Try 4").replace("Who.", "Record it in your practice log.")
+    r = _run_checker(bad)
+    assert r.returncode == 1
+    assert "3 exercise boxes" in r.stdout and "'practice log'" in r.stdout, r.stdout
+    first = bad.replace('title: "3. Good chapter"', 'title: "1. Light chapter"')
+    r = _run_checker(first)
+    assert r.returncode == 0, r.stdout
 
 def test_checker_flags_wrong_order_and_bad_cite_and_missing_figure():
     bad = CHAPTER_OK.replace(":::{seealso} Further reading", ":::{seealso} More").replace("## A critical look", ":::{seealso} Further reading\n- x\n:::\n\n## A critical look", 1)

@@ -16,6 +16,9 @@ ORDERED = [
 ]
 # Tasks, assignments and the exam live in Canvas, not in the book.
 COURSE_ONLY = ["## This week's lab", "### Explore (about", "### Reflect (about", "### Create (about"]
+# From chapter 2 on, a chapter follows the setup of Sensing Sound and Music; chapter 1 is lighter and exempt.
+COURSE_WORDS = ["practice log", "your log", "portfolio", "exposition"]
+MIN_EXERCISES = 4
 QUESTIONS = 5
 SUMMARY_MAX_WORDS = 150
 BLOCK_RE = r"```\{admonition\} %s\n(?::[a-z]+:[^\n]*\n)*(.*?)```"
@@ -72,8 +75,15 @@ def check(book):
         links.extend((rel, f, anchor) for f, anchor in LINK_RE.findall(text))
         for anchor in re.findall(r"\]\(#([a-z0-9-]+)\)", text):
             problems.append(f"{rel}: bare link (#{anchor}); write {rel}#{anchor}, the link check reads a bare anchor as dead")
-        if not TITLE_RE.search(text):
+        if not (title := TITLE_RE.search(text)):
             continue
+        if int(title.group(1)) >= 2:
+            n = text.count("```{exercise}")
+            if n < MIN_EXERCISES:
+                problems.append(f"{rel}: {n} exercise boxes, at least {MIN_EXERCISES}")
+            for word in COURSE_WORDS:
+                if word in text.lower():
+                    problems.append(f"{rel}: course wording {word!r} belongs in Canvas, not in a chapter")
         pos = -1
         for marker in ORDERED:
             at = text.find(marker, pos + 1)
