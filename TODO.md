@@ -95,43 +95,15 @@ been read by ARJ.
   web tool" and "Agents in time"; in introduction, "Everyday work", "A taxonomy of generative
   models" and the innovation paragraph; in body, the quantum note and "Robots in performance,
   care and everyday life".
-- [ARJ] Research spotlights that now appear twice: the Musical Gestures Toolbox in `video.ipynb`
-  and `code.ipynb`; MishMash in `introduction.ipynb` and `images.ipynb`. One of each pair needs
-  another project.
+- [ARJ] MishMash is the Research spotlight of both `introduction.ipynb` and `images.ipynb`.
+  Chapter 4 needs another project, ideally one that works with images.
 - [ARJ] The Ethics thread of `code.ipynb` states as course policy that whoever starts an agent
   run answers for what it does. Confirm.
-- [ARJ] Claims without a source in the bibliography, to confirm or cite. Doubtful ones first:
-  `introduction.ipynb` "autumn of 2022 … first produced a photograph" and Dartmouth "coined the
-  phrase in 1956" (the proposal is from 1955); `how-it-works.ipynb` "a few hundred million to a
-  few trillion parameters" and AMBIENT as running (it ends in February 2027); `language.ipynb`
-  "over two centuries" for the National Library; `sound.ipynb` the key `DeezerIpsos2024` on a
-  survey "published in November 2025"; `code.ipynb` "the first widely used browser agent";
-  `body.ipynb` "what they call the better Lovelace test". Others: the musical dice game history
-  in `introduction.ipynb` (Kirnberger 1757, the 1792 game under Mozart's name), Markov's 1913
-  analysis in `how-it-works.ipynb`, "175 billion parameters" and "six to eighteen months" in
-  `language.ipynb`, "about 400 million pairs" in `multimodal.ipynb`, the size comparisons in
-  `images.ipynb`, "easily ten times" and tab completion "from 2021" in `code.ipynb`, the GDPR
-  sentence in `body.ipynb`, the Stable Diffusion attribution in the critical look of
-  `images.ipynb`, and the wording of the EU AI Act duty in `video.ipynb#transparency`.
-- [ARJ] Leftover `[2026?]` markers and bracketed queries from before the rework: `language.ipynb`
-  (Wikipedia policy date), `sound.ipynb` (label settlements), `video.ipynb` (three),
-  `spatial.ipynb` (XR pipeline note), `code.ipynb` (tool names, two), `body.ipynb` (two).
-- [ARJ] The energy estimator app has no rows for audio, 3D or an on-device model, so weeks 5, 7
-  and 10 ask for watts times seconds instead. Add rows, with sources, or leave it.
 - [ARJ] No bundled app runs a hidden Markov model or an autoencoder; a figure carries each. A
   small app for either would complete the set.
 - [ARJ] The overview: the learning outcomes box has eleven outcomes against four in the course
   description; "10 ECTS (suggested)"; the draft catalogue description; whether animation, named
   in the course description, gets a section in `video.ipynb`.
-- [ARJ] Contradictions found while the quizzes were written, all in text from before the rework:
-  `code.ipynb` says the four assistant patterns are "stable since about 2023" and that the agentic
-  one "became usable during 2025", and that an agent always has a stopping criterion while
-  Dr. Squiggles has none; `spatial.ipynb` says in its summary that splatting "has been the default
-  since 2023" where the body says it was published that year; `body.ipynb` hedges the quantum
-  claim with a marker in the note and states it flatly in the summary, and calls ZRob's learning
-  "a third way" beside "written, learned or evolved"; `multimodal.ipynb` says the failures "follow
-  from the architecture rather than from insufficient training" against an earlier passage.
-- [ARJ] The bibliography entry `ISMM_CoMo` points to an address that returns 404.
 
 ## Added 2026-11-27, AI on non-creative tasks
 
@@ -169,5 +141,4 @@ Six entries in `book/references.bib`; the list is `reference/links.md` in Dropbo
   generated from web pages and has wrong years (Sketchpad, the Transformer, The Dark Knight), so
   every line needs a proper source before use. Strongest gaps: dance (Beaman 1964, Noll 1967,
   LifeForms 1986) and story generation (BRUTUS, MEXICA, RACTER).
-- [ME] A short contribution guide for students (CONTRIBUTING.md): how to suggest a change on github.com, with and without an agent; the front page of MUS2655 promises that the class co-writes the book (Alexander, 30 November 2026). See the course folder, planning/2026-12-01-tools-and-front-page.md.
 - [ARJ] Try `qwen3:1.7b` in Ollama on an ordinary 8 GB laptop of each system (Windows, macOS, Ubuntu) before the course, and remove the teachers bracket on the laptop page; timings on one fast processor without a graphics card are in the course folder (`Undervisning/2027v/MUS2655-Creative AI/planning/level-1-models/`). The Codespaces quota from GitHub Education is also still unchecked (same page).

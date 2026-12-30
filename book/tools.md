@@ -46,8 +46,8 @@ The book also ships with its own small apps: single-page, self-contained tools b
 <details>
 <summary>Text and dialogue</summary>
 
-- [ChatGPT](https://chatgpt.com/), [Claude](https://claude.ai/), [Gemini](https://gemini.google.com/), [Mistral Le Chat](https://chat.mistral.ai/): commercial chat assistants; the UiO AI service wraps one of them for anything that involves personal data
-- [Sudowrite](https://www.sudowrite.com/), [NotebookLM](https://notebooklm.google.com/): writing-focused tools
+- [ChatGPT](https://chatgpt.com/), [Claude](https://claude.ai/), [Gemini](https://gemini.google.com/), [Mistral Le Chat](https://chat.mistral.ai/): commercial chat assistants; the UiO AI service, GPT UiO, gives access to several models under the university's privacy rules, and is the one to use for anything that involves personal data
+- [Sudowrite](https://www.sudowrite.com/), a writing tool, and [NotebookLM](https://notebooklm.google.com/), which answers from the sources you upload
 
 **Open alternative.** [LM Studio](https://lmstudio.ai/) and [Ollama](https://ollama.com/) run open-weight models locally on your own laptop.
 
@@ -59,7 +59,7 @@ The book also ships with its own small apps: single-page, self-contained tools b
 - [Midjourney](https://www.midjourney.com/), [Adobe Firefly](https://www.adobe.com/products/firefly.html), [Ideogram](https://ideogram.ai/): commercial text-to-image; the chat assistants above also generate images, and their free tiers are the easiest place to start
 - [Krea](https://www.krea.ai/), [Recraft](https://www.recraft.ai/): design-oriented tools
 
-**Open alternative.** [FLUX](https://blackforestlabs.ai/) and [Stable Diffusion](https://stability.ai/) are open-weight image models you can host yourself, run through [ComfyUI](https://www.comfy.org/) or [InvokeAI](https://invoke.com/). The FLUX.1 schnell weights carry an Apache 2.0 licence; check the licence of any other release before commercial use.
+**Open alternative.** [FLUX](https://blackforestlabs.ai/) and [Stable Diffusion](https://stability.ai/) are open-weight image models you can host yourself, run through [ComfyUI](https://www.comfy.org/) or [InvokeAI](https://github.com/invoke-ai/InvokeAI). The FLUX.1 schnell weights carry an Apache 2.0 licence; check the licence of any other release before commercial use.
 
 **Free and adjustable.** A hosted Stable Diffusion demo, run as a browser page on a model-hosting site, exposes the seed, the guidance value, and the step count with no account and no installation.
 
@@ -81,7 +81,7 @@ The book also ships with its own small apps: single-page, self-contained tools b
 
 - [Google Veo](https://deepmind.google/models/veo/), [Runway](https://runwayml.com/), [Kling](https://klingai.com/), [Luma Dream Machine](https://lumalabs.ai/dream-machine): text- and image-to-video, with Veo generating sound along with the picture. [Pika](https://pika.art/) is another name students may know from short-form video, as is OpenAI's Sora, which was discontinued in 2026.
 
-**Open alternative.** Open-weight video models exist and run on a single good GPU, with [Stable Video Diffusion](https://stability.ai/stable-video) as an early benchmark and newer model families such as Wan and HunyuanVideo following since. The licences differ: the open Wan releases are under Apache 2.0, while the HunyuanVideo licence excludes use in the EU and the UK, so check each release before using it.
+**Open alternative.** Open-weight video models exist and run on a single good GPU, with [Stable Video Diffusion](https://stability.ai/stable-video) as an early benchmark and newer model families such as Wan and HunyuanVideo following since. The licences differ: the open Wan releases are under Apache 2.0, while the HunyuanVideo licence excludes use in the EU, the UK, and South Korea, so check each release before using it.
 
 </details>
 
@@ -100,14 +100,14 @@ The book also ships with its own small apps: single-page, self-contained tools b
 <details>
 <summary>3D, XR, design, and games</summary>
 
-- [Luma AI](https://lumalabs.ai/), [Polycam](https://poly.cam/), [Scaniverse](https://scaniverse.com/): Gaussian splats and 3D capture on a phone; Scaniverse is free
+- [Polycam](https://poly.cam/), [Scaniverse](https://scaniverse.com/): Gaussian splats and 3D capture on a phone; basic capture in Scaniverse is free
 - [Meshy](https://www.meshy.ai/), [Tripo3D](https://www.tripo3d.ai/): text or image to 3D mesh
 - [Scenario](https://www.scenario.com/), [Layer](https://www.layer.ai/): game-art pipelines
 - [Meta Quest Browser](https://www.meta.com/quest/): a headset viewer for exploring Gaussian splats and WebXR scenes in VR
-- [Adobe Aero](https://www.adobe.com/products/aero.html): a phone AR viewer for placing a generated 3D asset in the room in front of you
+- [model-viewer](https://modelviewer.dev/): a web component that places a generated 3D asset in the room in front of you through the AR viewer built into a phone, with no app to install
 - [Grasshopper](https://www.grasshopper3d.com/): node-based generative design inside the commercial modeller Rhino, the tool architecture and product-design offices use
 
-**Open alternative.** [Nerfstudio](https://docs.nerf.studio/) is an open-source toolkit for building and viewing your own Gaussian splats, and [Hunyuan3D](https://github.com/Tencent/Hunyuan3D-2) is an open-weight image-to-3D model. [Geometry Nodes](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/index.html) in Blender and [OpenSCAD](https://openscad.org/) cover the same ground as Grasshopper for free, and their objects are printable by construction. [PrusaSlicer](https://www.prusa3d.com/page/prusaslicer_424/) and [Bambu Studio](https://github.com/bambulab/BambuStudio) are open-source slicers for the printers in the UiO makerspaces named in chapter 7.
+**Open alternative.** [Nerfstudio](https://docs.nerf.studio/) is an open-source toolkit for building and viewing your own Gaussian splats, and [Hunyuan3D](https://github.com/Tencent-Hunyuan/Hunyuan3D-2) is an open-weight image-to-3D model, though its licence excludes use in the EU, the UK, and South Korea. [Geometry Nodes](https://docs.blender.org/manual/en/latest/modeling/geometry_nodes/index.html) in Blender and [OpenSCAD](https://openscad.org/) cover the same ground as Grasshopper for free, and their objects are printable by construction. [PrusaSlicer](https://www.prusa3d.com/p/prusaslicer/) and [Bambu Studio](https://github.com/bambulab/BambuStudio) are open-source slicers for the printers found in university makerspaces.
 
 </details>
 

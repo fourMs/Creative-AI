@@ -361,7 +361,7 @@ Offline
 : Not done in real time: a request is made, the system works for seconds or minutes, and a finished result comes back to be judged afterwards. The word is used as in film and audio production and says nothing about the network.
 
 Open source
-: Software whose code anyone may read, change, and share. An open-source tool can wrap a closed model, and open weights are not open source unless the training code and data are shared as well.
+: Software whose code anyone may read, change, and share. An open-source tool can wrap a closed model, and open weights are not open source unless the training code and a detailed account of the training data are shared as well.
 
 Open-weight model
 : A model published as files that can be downloaded and run on one's own machine or servers. Open weights are not the same as open source, since the training data and training code are usually withheld even when the parameters are shared.
