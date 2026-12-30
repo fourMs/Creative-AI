@@ -43,7 +43,14 @@ jobs:
           written += 1
           print('wrote %d Markdown files, %d bibliography URLs' % (written, len(urls)))
           PY
-      - name: Check Markdown links
+      - name: Check Markdown links, first pass
         run: |
-          find . -name '*.md' -not -path './.git/*' -not -path './book/_build/*' -not -path './.venv/*' -not -path './notes/*' -not -path './.superpowers/*' -print0 \
-            | xargs -0 -I{} markdown-link-check -q -c .github/markdown-link-check.json {}
+          markdown-link-check --version
+          n=0
+          while IFS= read -r -d '' file; do
+            n=$((n + 1))
+            markdown-link-check -q -c .github/markdown-link-check.json "$file" 2>&1 | tee -a linkcheck.log || true
+          done < <(find . -name '*.md' -not -path './.git/*' -not -path './book/_build/*' -not -path './.venv/*' -not -path './notes/*' -not -path './.superpowers/*' -print0)
+          echo "FILES CHECKED: $n" | tee -a linkcheck.log
+      - name: Try the links reported dead again, and fail on those that stay dead
+        run: python scripts/retry-dead-links.py linkcheck.log

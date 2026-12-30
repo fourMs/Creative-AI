@@ -355,3 +355,41 @@ if __name__ == "__main__":
     for name, fn in list(globals().items()):
         if name.startswith("test_") and callable(fn):
             fn(); print("ok", name)
+
+
+def _retry_module():
+    import importlib.util
+    spec = importlib.util.spec_from_file_location(
+        "retry_dead_links", os.path.join(ROOT, "scripts", "retry-dead-links.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod
+
+LINK_LOG = """FILE: ./book/linkcheck-sound.md
+  [✖] https://slow.example/page → Status: 0
+  [✖] https://gone.example/missing → Status: 404
+  [✖] https://slow.example/page → Status: 0
+  [✖] ../missing-file.md → Status: 400
+
+  88 links checked.
+
+  ERROR: 3 dead links found in ./book/linkcheck-sound.md !
+"""
+
+def test_link_retry_passes_a_slow_link_and_keeps_a_dead_one():
+    mod = _retry_module()
+    links = mod.dead_links(LINK_LOG)
+    assert list(links) == ["https://slow.example/page", "https://gone.example/missing", "../missing-file.md"]
+    answers = {"https://slow.example/page": iter([0, 503, 200]),
+               "https://gone.example/missing": iter([404, 404, 404, 404])}
+    dead = mod.still_dead(links, {200, 301, 403}, attempts=4, pause=0, timeout=1,
+                          fetch=lambda url, timeout: next(answers[url]), sleep=lambda s: None)
+    # the slow link answered on the third attempt; the 404 and the missing file stay dead
+    assert dead == {"https://gone.example/missing": [404, 404, 404, 404], "../missing-file.md": [400]}
+
+def test_link_retry_fails_when_the_first_pass_did_not_run():
+    script = os.path.join(ROOT, "scripts", "retry-dead-links.py")
+    with tempfile.TemporaryDirectory() as d:
+        log = os.path.join(d, "log.txt")
+        for text, code in (("npm ERR! not found\n", 2), ("FILES CHECKED: 0\n", 2), ("FILES CHECKED: 31\n", 0)):
+            open(log, "w").write(text)
+            assert subprocess.run([PY, script, log], capture_output=True).returncode == code
