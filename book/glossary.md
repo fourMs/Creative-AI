@@ -375,6 +375,9 @@ Opt-out
 Outpainting
 : Extending an image beyond its original edges by treating the new area as a masked region for a diffusion model to fill.
 
+Over-refusal
+: A model or tool declining a harmless request because it resembles a harmful one, such as a scene of violence in a novel. It is the cost on the freedom side of the trade-off between freedom and safety.
+
 Overfitting
 : The opposite of generalisation: a model has effectively memorised its training examples and performs poorly on anything else.
 
