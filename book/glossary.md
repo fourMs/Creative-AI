@@ -423,6 +423,9 @@ Reasoning model
 Recurrent network
 : A network architecture that passes a running summary from one time step to the next, the standard architecture for text and audio until displaced by transformers around 2018.
 
+Recursive self-improvement
+: A hypothetical process in which an AI system rewrites its own code, architecture, or training procedure so that it becomes better at making the next change. Reinforcement learning, by contrast, tunes a model's behaviour within an architecture and a reward that stay fixed.
+
 Reinforcement learning
 : Learning in which nobody supplies examples of the right answer. A system acts, receives a reward, and adjusts its behaviour to earn more of it over many attempts.
 
